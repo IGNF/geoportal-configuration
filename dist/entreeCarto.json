@@ -13308,432 +13308,6 @@
       "base": true,
       "key": "ELEVATION.CONTOUR.LINE$GEOPORTAIL:OGC:WMTS"
     },
-    "ELEVATION.ELEVATIONGRIDCOVERAGE$GEOPORTAIL:OGC:WMTS": {
-      "name": "ELEVATION.ELEVATIONGRIDCOVERAGE",
-      "title": "MNT BDAlti V1",
-      "description": "BDAlti V1 au pas de 25m",
-      "globalConstraint": {
-        "maxScaleDenominator": 279541132.0143589,
-        "minScaleDenominator": 136494.69336638617,
-        "bbox": {
-          "left": -64.0,
-          "right": 168.0,
-          "top": 52.0,
-          "bottom": -23.0
-        }
-      },
-      "serviceParams": {
-        "id": "OGC:WMTS",
-        "version": "1.0.0",
-        "serverUrl": {
-          "full": "https://data.geopf.fr/wmts"
-        }
-      },
-      "defaultProjection": "IGNF:WGS84G",
-      "wmtsOptions": {
-        "tileMatrixSetLink": "WGS84G_0_11",
-        "tileMatrixSetLimits": {
-          "0": {
-            "minTileRow": "0",
-            "maxTileRow": "0",
-            "minTileCol": "0",
-            "maxTileCol": "1"
-          },
-          "1": {
-            "minTileRow": "0",
-            "maxTileRow": "1",
-            "minTileCol": "1",
-            "maxTileCol": "3"
-          },
-          "2": {
-            "minTileRow": "0",
-            "maxTileRow": "2",
-            "minTileCol": "2",
-            "maxTileCol": "7"
-          },
-          "3": {
-            "minTileRow": "1",
-            "maxTileRow": "5",
-            "minTileCol": "5",
-            "maxTileCol": "15"
-          },
-          "4": {
-            "minTileRow": "3",
-            "maxTileRow": "10",
-            "minTileCol": "10",
-            "maxTileCol": "30"
-          },
-          "5": {
-            "minTileRow": "6",
-            "maxTileRow": "20",
-            "minTileCol": "20",
-            "maxTileCol": "61"
-          },
-          "6": {
-            "minTileRow": "13",
-            "maxTileRow": "40",
-            "minTileCol": "41",
-            "maxTileCol": "123"
-          },
-          "7": {
-            "minTileRow": "27",
-            "maxTileRow": "80",
-            "minTileCol": "82",
-            "maxTileCol": "247"
-          },
-          "8": {
-            "minTileRow": "54",
-            "maxTileRow": "160",
-            "minTileCol": "164",
-            "maxTileCol": "494"
-          },
-          "9": {
-            "minTileRow": "108",
-            "maxTileRow": "321",
-            "minTileCol": "329",
-            "maxTileCol": "989"
-          },
-          "10": {
-            "minTileRow": "216",
-            "maxTileRow": "642",
-            "minTileCol": "659",
-            "maxTileCol": "1979"
-          },
-          "11": {
-            "minTileRow": "432",
-            "maxTileRow": "1285",
-            "minTileCol": "1319",
-            "maxTileCol": "3959"
-          }
-        }
-      },
-      "metadata": [
-        {
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ALTI",
-          "format": ""
-        },
-        {
-          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ALTI",
-          "format": ""
-        }
-      ],
-      "styles": [
-        {
-          "name": "normal",
-          "title": "Légende générique",
-          "current": true,
-          "url": null
-        }
-      ],
-      "legends": [
-        {
-          "format": "image/jpeg",
-          "url": "https://data.geopf.fr/annexes/ressources/legendes/LEGEND.jpg",
-          "minScaleDenominator": "200"
-        }
-      ],
-      "formats": [
-        {
-          "name": "image/x-bil;bits=32",
-          "current": true
-        }
-      ],
-      "thumbnail": "https://data.geopf.fr/annexes/ressources/metadata/thumbnail/vignette-bd-alti.jpg",
-      "producer": [
-        "INSTITUT NATIONAL DE L'INFORMATION GEOGRAPHIQUE ET FORESTIERE (IGN)"
-      ],
-      "thematic": [
-        "Altimétrie"
-      ],
-      "metadata_urls": [
-        "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ALTI",
-        "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ALTI"
-      ],
-      "key": "ELEVATION.ELEVATIONGRIDCOVERAGE$GEOPORTAIL:OGC:WMTS",
-      "base": false
-    },
-    "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES$GEOPORTAIL:OGC:WMTS": {
-      "name": "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES",
-      "title": "Modèle Numérique de Terrain issu du RGEALTI",
-      "description": "Modèle Numérique de Terrain issu du RGEALTI",
-      "globalConstraint": {
-        "maxScaleDenominator": 4367830.1877243575,
-        "minScaleDenominator": 17061.836670798253,
-        "bbox": {
-          "left": -62.9528,
-          "right": 58.0,
-          "top": 51.1053,
-          "bottom": -24.0
-        }
-      },
-      "serviceParams": {
-        "id": "OGC:WMTS",
-        "version": "1.0.0",
-        "serverUrl": {
-          "full": "https://data.geopf.fr/wmts"
-        }
-      },
-      "defaultProjection": "IGNF:WGS84G",
-      "wmtsOptions": {
-        "tileMatrixSetLink": "WGS84G_6_14",
-        "tileMatrixSetLimits": {
-          "6": {
-            "minTileRow": "13",
-            "maxTileRow": "40",
-            "minTileCol": "41",
-            "maxTileCol": "84"
-          },
-          "7": {
-            "minTileRow": "27",
-            "maxTileRow": "81",
-            "minTileCol": "83",
-            "maxTileCol": "169"
-          },
-          "8": {
-            "minTileRow": "55",
-            "maxTileRow": "162",
-            "minTileCol": "166",
-            "maxTileCol": "338"
-          },
-          "9": {
-            "minTileRow": "110",
-            "maxTileRow": "324",
-            "minTileCol": "332",
-            "maxTileCol": "676"
-          },
-          "10": {
-            "minTileRow": "221",
-            "maxTileRow": "648",
-            "minTileCol": "665",
-            "maxTileCol": "1353"
-          },
-          "11": {
-            "minTileRow": "442",
-            "maxTileRow": "1297",
-            "minTileCol": "1331",
-            "maxTileCol": "2707"
-          },
-          "12": {
-            "minTileRow": "885",
-            "maxTileRow": "2594",
-            "minTileCol": "2663",
-            "maxTileCol": "5415"
-          },
-          "13": {
-            "minTileRow": "1770",
-            "maxTileRow": "5188",
-            "minTileCol": "5326",
-            "maxTileCol": "10831"
-          },
-          "14": {
-            "minTileRow": "3540",
-            "maxTileRow": "10376",
-            "minTileCol": "10653",
-            "maxTileCol": "21663"
-          }
-        }
-      },
-      "metadata": [
-        {
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_RGE-ALTI",
-          "format": ""
-        },
-        {
-          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_RGE-ALTI",
-          "format": ""
-        }
-      ],
-      "styles": [
-        {
-          "name": "normal",
-          "title": "Légende générique",
-          "current": true,
-          "url": null
-        }
-      ],
-      "legends": [
-        {
-          "format": "image/jpeg",
-          "url": "https://data.geopf.fr/annexes/ressources/legendes/LEGEND.jpg",
-          "minScaleDenominator": "200"
-        }
-      ],
-      "formats": [
-        {
-          "name": "image/x-bil;bits=32",
-          "current": true
-        }
-      ],
-      "thumbnail": "https://data.geopf.fr/annexes/ressources/metadata/thumbnail/vignette-rgealti.jpg",
-      "producer": [
-        "INSTITUT NATIONAL DE L'INFORMATION GEOGRAPHIQUE ET FORESTIERE (IGN)"
-      ],
-      "thematic": [
-        "Altimétrie"
-      ],
-      "metadata_urls": [
-        "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_RGE-ALTI",
-        "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_RGE-ALTI"
-      ],
-      "key": "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES$GEOPORTAIL:OGC:WMTS",
-      "base": false
-    },
-    "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES.MNS$GEOPORTAIL:OGC:WMTS": {
-      "name": "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES.MNS",
-      "title": "Modèle numérique de surface",
-      "description": "Modèle numérique de surface",
-      "globalConstraint": {
-        "maxScaleDenominator": 17471320.75089743,
-        "minScaleDenominator": 2132.7295838497853,
-        "bbox": {
-          "left": -63.1968,
-          "right": 55.8639,
-          "top": 51.22,
-          "bottom": -21.4338
-        }
-      },
-      "serviceParams": {
-        "id": "OGC:WMTS",
-        "version": "1.0.0",
-        "serverUrl": {
-          "full": "https://data.geopf.fr/wmts"
-        }
-      },
-      "defaultProjection": "IGNF:WGS84G",
-      "wmtsOptions": {
-        "tileMatrixSetLink": "WGS84G_4_17",
-        "tileMatrixSetLimits": {
-          "4": {
-            "minTileRow": "3",
-            "maxTileRow": "9",
-            "minTileCol": "10",
-            "maxTileCol": "20"
-          },
-          "5": {
-            "minTileRow": "6",
-            "maxTileRow": "19",
-            "minTileCol": "20",
-            "maxTileCol": "41"
-          },
-          "6": {
-            "minTileRow": "13",
-            "maxTileRow": "39",
-            "minTileCol": "41",
-            "maxTileCol": "83"
-          },
-          "7": {
-            "minTileRow": "27",
-            "maxTileRow": "79",
-            "minTileCol": "83",
-            "maxTileCol": "167"
-          },
-          "8": {
-            "minTileRow": "55",
-            "maxTileRow": "158",
-            "minTileCol": "166",
-            "maxTileCol": "335"
-          },
-          "9": {
-            "minTileRow": "110",
-            "maxTileRow": "316",
-            "minTileCol": "332",
-            "maxTileCol": "670"
-          },
-          "10": {
-            "minTileRow": "220",
-            "maxTileRow": "633",
-            "minTileCol": "664",
-            "maxTileCol": "1341"
-          },
-          "11": {
-            "minTileRow": "441",
-            "maxTileRow": "1267",
-            "minTileCol": "1328",
-            "maxTileCol": "2683"
-          },
-          "12": {
-            "minTileRow": "882",
-            "maxTileRow": "2535",
-            "minTileCol": "2657",
-            "maxTileCol": "5367"
-          },
-          "13": {
-            "minTileRow": "1764",
-            "maxTileRow": "5071",
-            "minTileCol": "5315",
-            "maxTileCol": "10734"
-          },
-          "14": {
-            "minTileRow": "3529",
-            "maxTileRow": "10142",
-            "minTileCol": "10631",
-            "maxTileCol": "21468"
-          },
-          "15": {
-            "minTileRow": "7059",
-            "maxTileRow": "20285",
-            "minTileCol": "21263",
-            "maxTileCol": "42937"
-          },
-          "16": {
-            "minTileRow": "14119",
-            "maxTileRow": "40571",
-            "minTileCol": "42526",
-            "maxTileCol": "85875"
-          },
-          "17": {
-            "minTileRow": "28238",
-            "maxTileRow": "81143",
-            "minTileCol": "85053",
-            "maxTileCol": "171750"
-          }
-        }
-      },
-      "metadata": [
-        {
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_MNS-CORREL",
-          "format": ""
-        },
-        {
-          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_MNS-CORREL",
-          "format": ""
-        }
-      ],
-      "styles": [
-        {
-          "name": "normal",
-          "title": "Légende générique",
-          "current": true,
-          "url": null
-        }
-      ],
-      "legends": [
-        {
-          "format": "image/jpeg",
-          "url": "https://data.geopf.fr/annexes/ressources/legendes/LEGEND.jpg",
-          "minScaleDenominator": "200"
-        }
-      ],
-      "formats": [
-        {
-          "name": "image/x-bil;bits=32",
-          "current": true
-        }
-      ],
-      "thumbnail": "",
-      "producer": [
-        "INSTITUT NATIONAL DE L'INFORMATION GEOGRAPHIQUE ET FORESTIERE (IGN)"
-      ],
-      "thematic": [
-        "Altimétrie"
-      ],
-      "metadata_urls": [
-        "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_MNS-CORREL",
-        "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_MNS-CORREL"
-      ],
-      "key": "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES.MNS$GEOPORTAIL:OGC:WMTS",
-      "base": false
-    },
     "ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW$GEOPORTAIL:OGC:WMTS": {
       "name": "ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW",
       "title": "Estompage",
@@ -13888,137 +13462,6 @@
       ],
       "metadata_urls": [],
       "key": "ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW$GEOPORTAIL:OGC:WMTS",
-      "base": false
-    },
-    "ELEVATION.ELEVATIONGRIDCOVERAGE.SRTM3$GEOPORTAIL:OGC:WMTS": {
-      "name": "ELEVATION.ELEVATIONGRIDCOVERAGE.SRTM3",
-      "title": "MNT SRTM3",
-      "description": "MNT SRTM3 construit par la NASA et le NGA.",
-      "globalConstraint": {
-        "maxScaleDenominator": 139770566.00717944,
-        "minScaleDenominator": 272989.38673277234,
-        "bbox": {
-          "left": -180.0,
-          "right": 180.0,
-          "top": 61.0004,
-          "bottom": -56.0004
-        }
-      },
-      "serviceParams": {
-        "id": "OGC:WMTS",
-        "version": "1.0.0",
-        "serverUrl": {
-          "full": "https://data.geopf.fr/wmts"
-        }
-      },
-      "defaultProjection": "IGNF:WGS84G",
-      "wmtsOptions": {
-        "tileMatrixSetLink": "WGS84G_1_10",
-        "tileMatrixSetLimits": {
-          "1": {
-            "minTileRow": "0",
-            "maxTileRow": "1",
-            "minTileCol": "0",
-            "maxTileCol": "4"
-          },
-          "2": {
-            "minTileRow": "0",
-            "maxTileRow": "3",
-            "minTileCol": "0",
-            "maxTileCol": "8"
-          },
-          "3": {
-            "minTileRow": "1",
-            "maxTileRow": "6",
-            "minTileCol": "0",
-            "maxTileCol": "16"
-          },
-          "4": {
-            "minTileRow": "2",
-            "maxTileRow": "12",
-            "minTileCol": "0",
-            "maxTileCol": "32"
-          },
-          "5": {
-            "minTileRow": "5",
-            "maxTileRow": "25",
-            "minTileCol": "0",
-            "maxTileCol": "64"
-          },
-          "6": {
-            "minTileRow": "10",
-            "maxTileRow": "51",
-            "minTileCol": "0",
-            "maxTileCol": "128"
-          },
-          "7": {
-            "minTileRow": "20",
-            "maxTileRow": "103",
-            "minTileCol": "0",
-            "maxTileCol": "256"
-          },
-          "8": {
-            "minTileRow": "41",
-            "maxTileRow": "207",
-            "minTileCol": "0",
-            "maxTileCol": "512"
-          },
-          "9": {
-            "minTileRow": "82",
-            "maxTileRow": "415",
-            "minTileCol": "0",
-            "maxTileCol": "1024"
-          },
-          "10": {
-            "minTileRow": "164",
-            "maxTileRow": "830",
-            "minTileCol": "0",
-            "maxTileCol": "2048"
-          }
-        }
-      },
-      "metadata": [],
-      "styles": [
-        {
-          "name": "normal",
-          "title": "Légende générique",
-          "current": true,
-          "url": null
-        },
-        {
-          "name": "hypso_noalpha",
-          "title": "Teintes Hypsométriques Sans Transparence",
-          "current": true,
-          "url": null
-        }
-      ],
-      "legends": [
-        {
-          "format": "image/jpeg",
-          "url": "https://data.geopf.fr/annexes/ressources/legendes/LEGEND.jpg",
-          "minScaleDenominator": "200"
-        },
-        {
-          "format": "image/png",
-          "url": "https://data.geopf.fr/annexes/ressources/legendes/LEGEND.jpg",
-          "minScaleDenominator": 1
-        }
-      ],
-      "formats": [
-        {
-          "name": "image/x-bil;bits=32",
-          "current": true
-        }
-      ],
-      "thumbnail": "",
-      "producer": [
-        "INSTITUT NATIONAL DE L'INFORMATION GEOGRAPHIQUE ET FORESTIERE (IGN)"
-      ],
-      "thematic": [
-        "Altimétrie"
-      ],
-      "metadata_urls": [],
-      "key": "ELEVATION.ELEVATIONGRIDCOVERAGE.SRTM3$GEOPORTAIL:OGC:WMTS",
       "base": false
     },
     "ELEVATION.ELEVATIONGRIDCOVERAGE.THRESHOLD$GEOPORTAIL:OGC:WMTS": {
@@ -106879,6 +106322,278 @@
       "key": "EL.GridCoverage$GEOPORTAIL:OGC:WMS",
       "base": false
     },
+    "ELEVATION.ELEVATIONGRIDCOVERAGE$GEOPORTAIL:OGC:WMS": {
+      "name": "ELEVATION.ELEVATIONGRIDCOVERAGE",
+      "title": "MNT BDAlti V1",
+      "description": "BDAlti V1 au pas de 25m",
+      "globalConstraint": {
+        "minScaleDenominator": 1.2261526925223214,
+        "maxScaleDenominator": 2511.160714285714,
+        "bbox": {
+          "left": -64.0,
+          "right": 168.0,
+          "top": 52.0,
+          "bottom": -23.0
+        }
+      },
+      "serviceParams": {
+        "id": "OGC:WMS",
+        "version": "1.3.0",
+        "serverUrl": {
+          "full": "https://data.geopf.fr/wms-r/wms"
+        }
+      },
+      "defaultProjection": "IGNF:WGS84G",
+      "queryable": false,
+      "metadata": [
+        {
+          "format": "application/xml",
+          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ALTI"
+        },
+        {
+          "format": "text/html",
+          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ALTI"
+        }
+      ],
+      "styles": [
+        {
+          "name": "normal",
+          "title": "Légende générique"
+        }
+      ],
+      "legends": [
+        {
+          "format": "image/jpeg",
+          "url": "https://data.geopf.fr/annexes/ressources/legendes/LEGEND.jpg"
+        }
+      ],
+      "formats": [
+        {
+          "name": "image/png",
+          "current": true
+        },
+        {
+          "name": "image/jpeg",
+          "current": false
+        },
+        {
+          "name": "image/tiff",
+          "current": false
+        },
+        {
+          "name": "image/geotiff",
+          "current": false
+        },
+        {
+          "name": "image/x-bil;bits=32",
+          "current": false
+        }
+      ],
+      "thumbnail": "https://data.geopf.fr/annexes/ressources/metadata/thumbnail/vignette-bd-alti.jpg",
+      "producer": [
+        "INSTITUT NATIONAL DE L'INFORMATION GEOGRAPHIQUE ET FORESTIERE (IGN)"
+      ],
+      "thematic": [
+        "Altimétrie"
+      ],
+      "metadata_urls": [
+        "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ALTI",
+        "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ALTI"
+      ],
+      "key": "ELEVATION.ELEVATIONGRIDCOVERAGE$GEOPORTAIL:OGC:WMS",
+      "base": false
+    },
+    "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES$GEOPORTAIL:OGC:WMS": {
+      "name": "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES",
+      "title": "Modèle Numérique de Terrain issu du RGEALTI",
+      "description": "Modèle Numérique de Terrain issu du RGEALTI",
+      "globalConstraint": {
+        "minScaleDenominator": 0.15326908656528998,
+        "maxScaleDenominator": 39.236886160714285,
+        "bbox": {
+          "left": -62.95280769,
+          "right": 58.0,
+          "top": 51.10527968,
+          "bottom": -24.0
+        }
+      },
+      "serviceParams": {
+        "id": "OGC:WMS",
+        "version": "1.3.0",
+        "serverUrl": {
+          "full": "https://data.geopf.fr/wms-r/wms"
+        }
+      },
+      "defaultProjection": "IGNF:WGS84G",
+      "queryable": false,
+      "metadata": [
+        {
+          "format": "application/xml",
+          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_RGE-ALTI"
+        },
+        {
+          "format": "text/html",
+          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_RGE-ALTI"
+        }
+      ],
+      "styles": [
+        {
+          "name": "normal",
+          "title": "Légende générique",
+          "current": false
+        },
+        {
+          "name": "hypso",
+          "title": "Teinte Hypsométrique",
+          "current": true
+        },
+        {
+          "name": "terrainrgb",
+          "title": "Aspect",
+          "current": false
+        }
+      ],
+      "legends": [
+        {
+          "format": "image/jpeg",
+          "url": "https://data.geopf.fr/annexes/ressources/legendes/LEGEND.jpg"
+        },
+        {
+          "format": "image/png",
+          "url": "https://data.geopf.fr/annexes/ressources/legendes/LEGEND.jpg"
+        },
+        {
+          "format": "image/png",
+          "url": "http://ign.fr"
+        }
+      ],
+      "formats": [
+        {
+          "name": "image/png",
+          "current": true
+        },
+        {
+          "name": "image/jpeg",
+          "current": false
+        },
+        {
+          "name": "image/tiff",
+          "current": false
+        },
+        {
+          "name": "image/geotiff",
+          "current": false
+        },
+        {
+          "name": "image/x-bil;bits=32",
+          "current": false
+        }
+      ],
+      "thumbnail": "https://data.geopf.fr/annexes/ressources/metadata/thumbnail/vignette-rgealti.jpg",
+      "producer": [
+        "INSTITUT NATIONAL DE L'INFORMATION GEOGRAPHIQUE ET FORESTIERE (IGN)"
+      ],
+      "thematic": [
+        "Altimétrie"
+      ],
+      "metadata_urls": [
+        "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_RGE-ALTI",
+        "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_RGE-ALTI"
+      ],
+      "key": "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES$GEOPORTAIL:OGC:WMS",
+      "base": false
+    },
+    "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES.MNS$GEOPORTAIL:OGC:WMS": {
+      "name": "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES.MNS",
+      "title": "Modèle numérique de surface",
+      "description": "Modèle numérique de surface (MNS). PNG ou TIFF + style hypso pour une visualisation dans SIG tel que QGIS et TIFF + style normal pour des valeurs brutes.",
+      "globalConstraint": {
+        "minScaleDenominator": 0.019158635820661282,
+        "maxScaleDenominator": 156.94754464285714,
+        "bbox": {
+          "left": -63.19677759,
+          "right": 55.86392603,
+          "top": 51.22004662,
+          "bottom": -21.43377841
+        }
+      },
+      "serviceParams": {
+        "id": "OGC:WMS",
+        "version": "1.3.0",
+        "serverUrl": {
+          "full": "https://data.geopf.fr/wms-r/wms"
+        }
+      },
+      "defaultProjection": "IGNF:WGS84G",
+      "queryable": false,
+      "metadata": [
+        {
+          "format": "text/html",
+          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_MNS-CORREL"
+        },
+        {
+          "format": "application/xml",
+          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_MNS-CORREL"
+        }
+      ],
+      "styles": [
+        {
+          "name": "normal",
+          "title": "Légende générique",
+          "current": false
+        },
+        {
+          "name": "hypso",
+          "title": "Teinte Hypsométrique",
+          "current": true
+        }
+      ],
+      "legends": [
+        {
+          "format": "image/jpeg",
+          "url": "https://data.geopf.fr/annexes/ressources/legendes/LEGEND.jpg"
+        },
+        {
+          "format": "image/png",
+          "url": "https://data.geopf.fr/annexes/ressources/legendes/LEGEND.jpg"
+        }
+      ],
+      "formats": [
+        {
+          "name": "image/png",
+          "current": true
+        },
+        {
+          "name": "image/jpeg",
+          "current": false
+        },
+        {
+          "name": "image/tiff",
+          "current": false
+        },
+        {
+          "name": "image/geotiff",
+          "current": false
+        },
+        {
+          "name": "image/x-bil;bits=32",
+          "current": false
+        }
+      ],
+      "thumbnail": "",
+      "producer": [
+        "INSTITUT NATIONAL DE L'INFORMATION GEOGRAPHIQUE ET FORESTIERE (IGN)"
+      ],
+      "thematic": [
+        "Altimétrie"
+      ],
+      "metadata_urls": [
+        "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_MNS-CORREL",
+        "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_MNS-CORREL"
+      ],
+      "key": "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES.MNS$GEOPORTAIL:OGC:WMS",
+      "base": false
+    },
     "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES.MNS.SHADOW$GEOPORTAIL:OGC:WMS": {
       "name": "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES.MNS.SHADOW",
       "title": "Estompage appliqué au Modèle Numérique de Surface",
@@ -106960,6 +106675,103 @@
       "key": "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES.MNS.SHADOW$GEOPORTAIL:OGC:WMS",
       "base": false
     },
+    "ELEVATION.ELEVATIONGRIDCOVERAGE.SRTM3$GEOPORTAIL:OGC:WMS": {
+      "name": "ELEVATION.ELEVATIONGRIDCOVERAGE.SRTM3",
+      "title": "MNT SRTM3",
+      "description": "MNT SRTM3 construit par la NASA et le NGA.",
+      "globalConstraint": {
+        "minScaleDenominator": 2.452305385044643,
+        "maxScaleDenominator": 1255.580357142857,
+        "bbox": {
+          "left": -180.0,
+          "right": 180.0,
+          "top": 61.00041667,
+          "bottom": -56.00041667
+        }
+      },
+      "serviceParams": {
+        "id": "OGC:WMS",
+        "version": "1.3.0",
+        "serverUrl": {
+          "full": "https://data.geopf.fr/wms-r/wms"
+        }
+      },
+      "defaultProjection": "IGNF:WGS84G",
+      "queryable": false,
+      "metadata": [],
+      "styles": [
+        {
+          "name": "normal",
+          "title": "Légende générique",
+          "current": false
+        },
+        {
+          "name": "hypso",
+          "title": "Teinte Hypsométrique",
+          "current": true
+        },
+        {
+          "name": "hypso_noalpha",
+          "title": "Teintes Hypsométriques Sans Transparence",
+          "current": false
+        },
+        {
+          "name": "estompage_grayscale",
+          "title": "Estompage",
+          "current": false
+        }
+      ],
+      "legends": [
+        {
+          "format": "image/jpeg",
+          "url": "https://data.geopf.fr/annexes/ressources/legendes/LEGEND.jpg"
+        },
+        {
+          "format": "image/png",
+          "url": "https://data.geopf.fr/annexes/ressources/legendes/LEGEND.jpg"
+        },
+        {
+          "format": "image/png",
+          "url": "https://data.geopf.fr/annexes/ressources/legendes/LEGEND.jpg"
+        },
+        {
+          "format": "image/png",
+          "url": "https://data.geopf.fr/annexes/ressources/legendes/LEGEND.jpg"
+        }
+      ],
+      "formats": [
+        {
+          "name": "image/png",
+          "current": true
+        },
+        {
+          "name": "image/jpeg",
+          "current": false
+        },
+        {
+          "name": "image/tiff",
+          "current": false
+        },
+        {
+          "name": "image/geotiff",
+          "current": false
+        },
+        {
+          "name": "image/x-bil;bits=32",
+          "current": false
+        }
+      ],
+      "thumbnail": "",
+      "producer": [
+        "INSTITUT NATIONAL DE L'INFORMATION GEOGRAPHIQUE ET FORESTIERE (IGN)"
+      ],
+      "thematic": [
+        "Altimétrie"
+      ],
+      "metadata_urls": [],
+      "key": "ELEVATION.ELEVATIONGRIDCOVERAGE.SRTM3$GEOPORTAIL:OGC:WMS",
+      "base": false
+    },
     "EXPLGPF-193$GEOPORTAIL:OGC:WMS": {
       "name": "EXPLGPF-193",
       "title": "EXPLGPF-193",
@@ -106988,15 +106800,18 @@
       "styles": [
         {
           "name": "BDORTHOHISTORIQUE",
-          "title": "BDOrthoHistorique"
+          "title": "BDOrthoHistorique",
+          "current": true
         },
         {
           "name": "normal",
-          "title": "Légende générique"
+          "title": "Légende générique",
+          "current": false
         },
         {
           "name": "BDORTHOHISTORIQUEEXTRACTION",
-          "title": "Style BDOrthoHistorique pour l'extraction"
+          "title": "Style BDOrthoHistorique pour l'extraction",
+          "current": false
         }
       ],
       "legends": [
@@ -107153,11 +106968,13 @@
       "styles": [
         {
           "name": "normal",
-          "title": "Légende générique"
+          "title": "Légende générique",
+          "current": false
         },
         {
           "name": "BUILDINGS.BUILDINGS",
-          "title": "BUILDINGS.BUILDINGS"
+          "title": "BUILDINGS.BUILDINGS",
+          "current": true
         }
       ],
       "legends": [
@@ -107537,11 +107354,13 @@
       "styles": [
         {
           "name": "normal",
-          "title": "Données Brutes"
+          "title": "Données Brutes",
+          "current": false
         },
         {
           "name": "hypso_mnh",
-          "title": "Teinte Hypsométrique MNH"
+          "title": "Teinte Hypsométrique MNH",
+          "current": true
         }
       ],
       "legends": [
@@ -107614,11 +107433,13 @@
       "styles": [
         {
           "name": "normal",
-          "title": "Données Brutes"
+          "title": "Données Brutes",
+          "current": false
         },
         {
           "name": "hypso_mnh",
-          "title": "Teinte Hypsométrique MNH"
+          "title": "Teinte Hypsométrique MNH",
+          "current": true
         }
       ],
       "legends": [
@@ -107692,11 +107513,13 @@
       "styles": [
         {
           "name": "normal",
-          "title": "Données Brutes"
+          "title": "Données Brutes",
+          "current": false
         },
         {
           "name": "hypso_mnh",
-          "title": "Teinte Hypsométrique MNH"
+          "title": "Teinte Hypsométrique MNH",
+          "current": true
         }
       ],
       "legends": [
@@ -107769,11 +107592,13 @@
       "styles": [
         {
           "name": "normal",
-          "title": "Données Brutes"
+          "title": "Données Brutes",
+          "current": false
         },
         {
           "name": "hypso",
-          "title": "Teinte Hypsométrique"
+          "title": "Teinte Hypsométrique",
+          "current": true
         }
       ],
       "legends": [
@@ -107846,11 +107671,13 @@
       "styles": [
         {
           "name": "normal",
-          "title": "Données Brutes"
+          "title": "Données Brutes",
+          "current": false
         },
         {
           "name": "hypso",
-          "title": "Teinte Hypsométrique"
+          "title": "Teinte Hypsométrique",
+          "current": true
         }
       ],
       "legends": [
@@ -107924,11 +107751,13 @@
       "styles": [
         {
           "name": "normal",
-          "title": "Données Brutes"
+          "title": "Données Brutes",
+          "current": false
         },
         {
           "name": "hypso",
-          "title": "Teinte Hypsométrique"
+          "title": "Teinte Hypsométrique",
+          "current": true
         }
       ],
       "legends": [
@@ -108001,11 +107830,13 @@
       "styles": [
         {
           "name": "normal",
-          "title": "Données Brutes"
+          "title": "Données Brutes",
+          "current": false
         },
         {
           "name": "hypso",
-          "title": "Teinte Hypsométrique"
+          "title": "Teinte Hypsométrique",
+          "current": true
         }
       ],
       "legends": [
@@ -108078,11 +107909,13 @@
       "styles": [
         {
           "name": "normal",
-          "title": "Données Brutes"
+          "title": "Données Brutes",
+          "current": false
         },
         {
           "name": "hypso",
-          "title": "Teinte Hypsométrique"
+          "title": "Teinte Hypsométrique",
+          "current": true
         }
       ],
       "legends": [
@@ -108156,11 +107989,13 @@
       "styles": [
         {
           "name": "normal",
-          "title": "Données Brutes"
+          "title": "Données Brutes",
+          "current": false
         },
         {
           "name": "hypso",
-          "title": "Teinte Hypsométrique"
+          "title": "Teinte Hypsométrique",
+          "current": true
         }
       ],
       "legends": [
@@ -108234,11 +108069,13 @@
       "styles": [
         {
           "name": "normal",
-          "title": "Données Brutes"
+          "title": "Données Brutes",
+          "current": false
         },
         {
           "name": "hypso",
-          "title": "Teinte Hypsométrique"
+          "title": "Teinte Hypsométrique",
+          "current": true
         }
       ],
       "legends": [
@@ -108821,10 +108658,10 @@
       ],
       "thumbnail": "https://raw.githubusercontent.com/IGNF/geoportal-configuration/refs/heads/new-url/extractor-thumbnails/thumbnails-wms-r/INSEE.FILOSOFI.PART.ENFANTS.0.17.ANS.SECRET.png",
       "producer": [
-        "INSTITUT NATIONAL DE L'INFORMATION GEOGRAPHIQUE ET FORESTIERE (IGN)"
+        "Autres"
       ],
       "thematic": [
-        "Société"
+        "Autres"
       ],
       "metadata_urls": [
         "https://cartes.gouv.fr/rechercher-une-donnee/dataset/INSEE_DONNEES",
@@ -108998,11 +108835,13 @@
       "styles": [
         {
           "name": "style_mgp",
-          "title": "MGP - Qualité habitat chiroptères avec lumière"
+          "title": "MGP - Qualité habitat chiroptères avec lumière",
+          "current": true
         },
         {
           "name": "style_normal",
-          "title": "MGP - Style brut - Qualité habitat chiroptères avec lumière"
+          "title": "MGP - Style brut - Qualité habitat chiroptères avec lumière",
+          "current": false
         }
       ],
       "legends": [
@@ -109075,11 +108914,13 @@
       "styles": [
         {
           "name": "style_mgp",
-          "title": "MGP - Différence qualité habitat chiroptères avec et sans lumière"
+          "title": "MGP - Différence qualité habitat chiroptères avec et sans lumière",
+          "current": true
         },
         {
           "name": "style_normal",
-          "title": "MGP - Style brut - Différence qualité habitat chiroptères avec et sans lumière"
+          "title": "MGP - Style brut - Différence qualité habitat chiroptères avec et sans lumière",
+          "current": false
         }
       ],
       "legends": [
@@ -109152,11 +108993,13 @@
       "styles": [
         {
           "name": "style_mgp",
-          "title": "MGP - Qualité habitat chiroptères sans lumière"
+          "title": "MGP - Qualité habitat chiroptères sans lumière",
+          "current": true
         },
         {
           "name": "style_normal",
-          "title": "MGP - Style brut - Qualité habitat chiroptères sans lumière"
+          "title": "MGP - Style brut - Qualité habitat chiroptères sans lumière",
+          "current": false
         }
       ],
       "legends": [
@@ -109229,11 +109072,13 @@
       "styles": [
         {
           "name": "style_mgp",
-          "title": "MGP -Enjeux de la pollution lumineuse sur la biodiversité"
+          "title": "MGP -Enjeux de la pollution lumineuse sur la biodiversité",
+          "current": true
         },
         {
           "name": "style_normal",
-          "title": "MGP - Style brut - Enjeux de la pollution lumineuse sur la biodiversité"
+          "title": "MGP - Style brut - Enjeux de la pollution lumineuse sur la biodiversité",
+          "current": false
         }
       ],
       "legends": [
@@ -109306,11 +109151,13 @@
       "styles": [
         {
           "name": "style_mgp",
-          "title": "MGP - Synthèse des enjeux de la pollution lumineuse"
+          "title": "MGP - Synthèse des enjeux de la pollution lumineuse",
+          "current": true
         },
         {
           "name": "style_normal",
-          "title": "MGP - Style brut - Synthèse des enjeux de la pollution lumineuse"
+          "title": "MGP - Style brut - Synthèse des enjeux de la pollution lumineuse",
+          "current": false
         }
       ],
       "legends": [
@@ -111823,19 +111670,23 @@
       "styles": [
         {
           "name": "normal",
-          "title": "Légende générique"
+          "title": "Légende générique",
+          "current": false
         },
         {
           "name": "hypso",
-          "title": "Teinte Hypsométrique"
+          "title": "Teinte Hypsométrique",
+          "current": true
         },
         {
           "name": "hypso_noalpha",
-          "title": "Teintes Hypsométriques Sans Transparence"
+          "title": "Teintes Hypsométriques Sans Transparence",
+          "current": false
         },
         {
           "name": "terrainrgb",
-          "title": "Aspect"
+          "title": "Aspect",
+          "current": false
         }
       ],
       "legends": [
@@ -111928,15 +111779,18 @@
       "styles": [
         {
           "name": "normal",
-          "title": "Légende générique"
+          "title": "Légende générique",
+          "current": false
         },
         {
           "name": "hypso",
-          "title": "Teinte Hypsométrique"
+          "title": "Teinte Hypsométrique",
+          "current": true
         },
         {
           "name": "hypso_noalpha",
-          "title": "Teintes Hypsométriques Sans Transparence"
+          "title": "Teintes Hypsométriques Sans Transparence",
+          "current": false
         }
       ],
       "legends": [
@@ -112025,11 +111879,13 @@
       "styles": [
         {
           "name": "normal",
-          "title": "Légende générique"
+          "title": "Légende générique",
+          "current": false
         },
         {
           "name": "hypso",
-          "title": "Teinte Hypsométrique"
+          "title": "Teinte Hypsométrique",
+          "current": true
         }
       ],
       "legends": [
@@ -112114,15 +111970,18 @@
       "styles": [
         {
           "name": "normal",
-          "title": "Légende générique"
+          "title": "Légende générique",
+          "current": false
         },
         {
           "name": "hypso",
-          "title": "Teinte Hypsométrique"
+          "title": "Teinte Hypsométrique",
+          "current": true
         },
         {
           "name": "hypso_noalpha",
-          "title": "Teintes Hypsométriques Sans Transparence"
+          "title": "Teintes Hypsométriques Sans Transparence",
+          "current": false
         }
       ],
       "legends": [
@@ -112211,15 +112070,18 @@
       "styles": [
         {
           "name": "normal",
-          "title": "Légende générique"
+          "title": "Légende générique",
+          "current": false
         },
         {
           "name": "hypso",
-          "title": "Teinte Hypsométrique"
+          "title": "Teinte Hypsométrique",
+          "current": true
         },
         {
           "name": "hypso_noalpha",
-          "title": "Teintes Hypsométriques Sans Transparence"
+          "title": "Teintes Hypsométriques Sans Transparence",
+          "current": false
         }
       ],
       "legends": [
@@ -112308,15 +112170,18 @@
       "styles": [
         {
           "name": "normal",
-          "title": "Légende générique"
+          "title": "Légende générique",
+          "current": false
         },
         {
           "name": "hypso",
-          "title": "Teinte Hypsométrique"
+          "title": "Teinte Hypsométrique",
+          "current": true
         },
         {
           "name": "hypso_noalpha",
-          "title": "Teintes Hypsométriques Sans Transparence"
+          "title": "Teintes Hypsométriques Sans Transparence",
+          "current": false
         }
       ],
       "legends": [
@@ -112405,15 +112270,18 @@
       "styles": [
         {
           "name": "normal",
-          "title": "Légende générique"
+          "title": "Légende générique",
+          "current": false
         },
         {
           "name": "hypso",
-          "title": "Teinte Hypsométrique"
+          "title": "Teinte Hypsométrique",
+          "current": true
         },
         {
           "name": "hypso_noalpha",
-          "title": "Teintes Hypsométriques Sans Transparence"
+          "title": "Teintes Hypsométriques Sans Transparence",
+          "current": false
         }
       ],
       "legends": [
@@ -113972,11 +113840,11 @@
         "Autres"
       ],
       "thematic": [
+        "Constructions et ouvrages",
         "Océans",
         "Environnement",
         "Cadastre, aménagement",
-        "Eaux intérieures, Hydrographie",
-        "Constructions et ouvrages"
+        "Eaux intérieures, Hydrographie"
       ],
       "metadata_urls": [
         "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http%3A%2F%2Fwww.isotc211.org%2F2005%2Fgmd&elementSetName=full&ID=pcrs_image_ccin_2026",
@@ -158369,8 +158237,8 @@
         "EPTB de la Sarthe"
       ],
       "thematic": [
-        "Environnement",
-        "Eaux intérieures, Hydrographie"
+        "Eaux intérieures, Hydrographie",
+        "Environnement"
       ],
       "metadata_urls": [
         "https://cartes.gouv.fr/rechercher-une-donnee/dataset/PAPI_Sarthe",
