@@ -81,23 +81,24 @@
         "LABELS.TOURISTIQUES:stations_classees$GEOPORTAIL:OGC:WFS",
         "LABELS.TOURISTIQUES:stations_vertes$GEOPORTAIL:OGC:WFS",
         "TRACES.RANDO.HIVERNALE:traces_rando_hivernale$GEOPORTAIL:OGC:WFS",
-        "LABELS.TOURISTIQUES:villages_etape$GEOPORTAIL:OGC:WFS"
+        "LABELS.TOURISTIQUES:villages_etape$GEOPORTAIL:OGC:WFS",
+        "IGNF-TRACES-RANDO-HIVERNALE$GEOPORTAIL:GPP:TMS"
       ]
     }
   },
   "layers": {
     "TRACES.RANDO.HIVERNALE$GEOPORTAIL:OGC:WMTS": {
       "name": "TRACES.RANDO.HIVERNALE",
-      "title": "Traces de randonnée hivernale",
-      "description": "Traces de randonnée hivernale (à ski, à raquette) ; édition : 2025-12-10",
+      "title": "Trace de randonnée hivernale (à ski, à raquette)",
+      "description": "Trace de randonnée hivernale (à ski, à raquette) ; édition : 2026-11-12",
       "globalConstraint": {
         "maxScaleDenominator": 8735660.375448715,
         "minScaleDenominator": 8530.918335399145,
         "bbox": {
-          "left": 5.44835,
-          "right": 7.20036,
-          "top": 46.4052,
-          "bottom": 44.1893
+          "left": -63.2812,
+          "right": 55.8984,
+          "top": 53.4948,
+          "bottom": -21.5973
         }
       },
       "serviceParams": {
@@ -112,70 +113,70 @@
         "tileMatrixSetLink": "PM_6_16",
         "tileMatrixSetLimits": {
           "6": {
-            "minTileRow": "22",
-            "maxTileRow": "23",
-            "minTileCol": "32",
-            "maxTileCol": "33"
+            "minTileRow": "20",
+            "maxTileRow": "35",
+            "minTileCol": "20",
+            "maxTileCol": "41"
           },
           "7": {
-            "minTileRow": "45",
-            "maxTileRow": "46",
-            "minTileCol": "65",
-            "maxTileCol": "66"
+            "minTileRow": "41",
+            "maxTileRow": "71",
+            "minTileCol": "41",
+            "maxTileCol": "83"
           },
           "8": {
-            "minTileRow": "90",
-            "maxTileRow": "92",
-            "minTileCol": "131",
-            "maxTileCol": "133"
+            "minTileRow": "82",
+            "maxTileRow": "143",
+            "minTileCol": "82",
+            "maxTileCol": "167"
           },
           "9": {
-            "minTileRow": "181",
-            "maxTileRow": "185",
-            "minTileCol": "263",
-            "maxTileCol": "266"
+            "minTileRow": "165",
+            "maxTileRow": "287",
+            "minTileCol": "165",
+            "maxTileCol": "335"
           },
           "10": {
-            "minTileRow": "362",
-            "maxTileRow": "371",
-            "minTileCol": "527",
-            "maxTileCol": "532"
+            "minTileRow": "331",
+            "maxTileRow": "574",
+            "minTileCol": "331",
+            "maxTileCol": "670"
           },
           "11": {
-            "minTileRow": "725",
-            "maxTileRow": "743",
-            "minTileCol": "1054",
-            "maxTileCol": "1064"
+            "minTileRow": "662",
+            "maxTileRow": "1149",
+            "minTileCol": "663",
+            "maxTileCol": "1341"
           },
           "12": {
-            "minTileRow": "1450",
-            "maxTileRow": "1486",
-            "minTileCol": "2109",
-            "maxTileCol": "2129"
+            "minTileRow": "1324",
+            "maxTileRow": "2299",
+            "minTileCol": "1327",
+            "maxTileCol": "2683"
           },
           "13": {
-            "minTileRow": "2901",
-            "maxTileRow": "2972",
-            "minTileCol": "4219",
-            "maxTileCol": "4259"
+            "minTileRow": "2649",
+            "maxTileRow": "4599",
+            "minTileCol": "2655",
+            "maxTileCol": "5367"
           },
           "14": {
-            "minTileRow": "5802",
-            "maxTileRow": "5945",
-            "minTileCol": "8439",
-            "maxTileCol": "8519"
+            "minTileRow": "5299",
+            "maxTileRow": "9199",
+            "minTileCol": "5311",
+            "maxTileCol": "10735"
           },
           "15": {
-            "minTileRow": "11604",
-            "maxTileRow": "11891",
-            "minTileCol": "16879",
-            "maxTileCol": "17039"
+            "minTileRow": "10598",
+            "maxTileRow": "18398",
+            "minTileCol": "10623",
+            "maxTileCol": "21471"
           },
           "16": {
-            "minTileRow": "23208",
-            "maxTileRow": "23782",
-            "minTileCol": "33759",
-            "maxTileCol": "34078"
+            "minTileRow": "21197",
+            "maxTileRow": "36796",
+            "minTileCol": "21247",
+            "maxTileCol": "42943"
           }
         }
       },
@@ -686,7 +687,7 @@
     "BDCARTO-ADMINISTRATIF_WLD_WGS84G$GEOPORTAIL:OGC:WMS": {
       "name": "BDCARTO-ADMINISTRATIF_WLD_WGS84G",
       "title": "BD CARTO® ADMINISTRATIF",
-      "description": null,
+      "description": "BD CARTO® thème ADMINISTRATIF édition 2026-03-15",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -750,18 +751,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -806,6 +795,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -818,7 +811,7 @@
     "BDCARTO-BATI_WLD_WGS84G$GEOPORTAIL:OGC:WMS": {
       "name": "BDCARTO-BATI_WLD_WGS84G",
       "title": "BD CARTO® BATI",
-      "description": null,
+      "description": "BD CARTO® thème BATI édition 2026-03-15",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -882,18 +875,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -938,6 +919,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -950,7 +935,7 @@
     "BDCARTO-HYDROGRAPHIE_WLD_WGS84G$GEOPORTAIL:OGC:WMS": {
       "name": "BDCARTO-HYDROGRAPHIE_WLD_WGS84G",
       "title": "BD CARTO® HYDROGRAPHIE",
-      "description": null,
+      "description": "BD CARTO® thème HYDROGRAPHIE édition 2026-03-15",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -972,12 +957,12 @@
       "queryable": true,
       "metadata": [
         {
-          "format": "application/xml",
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-CARTO"
-        },
-        {
           "format": "text/html",
           "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-CARTO"
+        },
+        {
+          "format": "application/xml",
+          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-CARTO"
         }
       ],
       "styles": [
@@ -1014,18 +999,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -1070,6 +1043,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -1082,7 +1059,7 @@
     "BDCARTO-LIEUX_NOMMES_WLD_WGS84G$GEOPORTAIL:OGC:WMS": {
       "name": "BDCARTO-LIEUX_NOMMES_WLD_WGS84G",
       "title": "BD CARTO® LIEUX_NOMMES",
-      "description": null,
+      "description": "BD CARTO® thème LIEUX_NOMMES édition 2026-03-15",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -1146,18 +1123,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -1202,6 +1167,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -1214,7 +1183,7 @@
     "BDCARTO-OCCUPATION_DU_SOL_WLD_WGS84G$GEOPORTAIL:OGC:WMS": {
       "name": "BDCARTO-OCCUPATION_DU_SOL_WLD_WGS84G",
       "title": "BD CARTO® OCCUPATION_DU_SOL",
-      "description": null,
+      "description": "BD CARTO® thème OCCUPATION_DU_SOL édition 2026-03-15",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -1278,18 +1247,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -1334,6 +1291,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -1346,7 +1307,7 @@
     "BDCARTO-SERVICE_ET_ACTIVITES_WLD_WGS84G$GEOPORTAIL:OGC:WMS": {
       "name": "BDCARTO-SERVICE_ET_ACTIVITES_WLD_WGS84G",
       "title": "BDCarto SERVICE_ET_ACTIVITES",
-      "description": null,
+      "description": "BDCarto thème SERVICE_ET_ACTIVITES édition 2026-03-15",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -1410,18 +1371,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -1466,6 +1415,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -1478,7 +1431,7 @@
     "BDCARTO-TRANSPORT_WLD_WGS84G$GEOPORTAIL:OGC:WMS": {
       "name": "BDCARTO-TRANSPORT_WLD_WGS84G",
       "title": "BD CARTO® TRANSPORT",
-      "description": null,
+      "description": "BD CARTO® thème TRANSPORT édition 2026-03-15",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -1542,18 +1495,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -1598,6 +1539,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -1610,7 +1555,7 @@
     "BDCARTO-ZONES_REGLEMENTEES_WLD_WGS84G$GEOPORTAIL:OGC:WMS": {
       "name": "BDCARTO-ZONES_REGLEMENTEES_WLD_WGS84G",
       "title": "BD CARTO® ZONES_REGLEMENTEES",
-      "description": null,
+      "description": "BD CARTO® thème ZONES_REGLEMENTEES édition 2026-03-15",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -1632,12 +1577,12 @@
       "queryable": true,
       "metadata": [
         {
-          "format": "application/xml",
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-CARTO"
-        },
-        {
           "format": "text/html",
           "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-CARTO"
+        },
+        {
+          "format": "application/xml",
+          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-CARTO"
         }
       ],
       "styles": [
@@ -1674,18 +1619,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -1730,6 +1663,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -1742,7 +1679,7 @@
     "CLEFVERTE$GEOPORTAIL:OGC:WMS": {
       "name": "CLEFVERTE",
       "title": "CLEF_VERTE édition 2025-07-01",
-      "description": null,
+      "description": "CLEF_VERTE édition 2025-07-01",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -1764,12 +1701,12 @@
       "queryable": true,
       "metadata": [
         {
-          "format": "application/xml",
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=TERAGIR_CLEF-VERTE"
-        },
-        {
           "format": "text/html",
           "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/TERAGIR_CLEF-VERTE"
+        },
+        {
+          "format": "application/xml",
+          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=TERAGIR_CLEF-VERTE"
         }
       ],
       "styles": [
@@ -1806,18 +1743,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -1862,6 +1787,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -1873,8 +1802,8 @@
     },
     "COMMUNESTOURISTIQUES$GEOPORTAIL:OGC:WMS": {
       "name": "COMMUNESTOURISTIQUES",
-      "title": "COMMUNES_TOURISTIQUES édition 2026-09-01",
-      "description": null,
+      "title": "COMMUNES_TOURISTIQUES édition 2026-12-01",
+      "description": "COMMUNES_TOURISTIQUES édition 2026-12-01",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -1938,18 +1867,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -1994,6 +1911,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -2006,7 +1927,7 @@
     "PAVILLONBLEU$GEOPORTAIL:OGC:WMS": {
       "name": "PAVILLONBLEU",
       "title": "PAVILLON_BLEU édition 2025-07-01",
-      "description": null,
+      "description": "PAVILLON_BLEU édition 2025-07-01",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -2028,12 +1949,12 @@
       "queryable": true,
       "metadata": [
         {
-          "format": "application/xml",
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=TERAGIR_PAVILLON-BLEU"
-        },
-        {
           "format": "text/html",
           "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/TERAGIR_PAVILLON-BLEU"
+        },
+        {
+          "format": "application/xml",
+          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=TERAGIR_PAVILLON-BLEU"
         }
       ],
       "styles": [
@@ -2070,18 +1991,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -2126,6 +2035,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -2138,7 +2051,7 @@
     "POI.SPORT.CENTRE$GEOPORTAIL:OGC:WMS": {
       "name": "POI.SPORT.CENTRE",
       "title": "Complexes sportifs et terrains de sports",
-      "description": null,
+      "description": "Localisation des complexes sportifs et terrains de sports en France métropolitaine. Source des données : BD Topo mars 2026",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -2193,18 +2106,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -2249,6 +2150,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -2261,7 +2166,7 @@
     "POI.SPORT.GOLF$GEOPORTAIL:OGC:WMS": {
       "name": "POI.SPORT.GOLF",
       "title": "Golf",
-      "description": null,
+      "description": "Localisation des terrains de golf. Source des données : BD Topo mars 2026",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -2316,18 +2221,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -2372,6 +2265,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -2384,7 +2281,7 @@
     "POI.SPORT.ICE_RINK$GEOPORTAIL:OGC:WMS": {
       "name": "POI.SPORT.ICE_RINK",
       "title": "Patinoires",
-      "description": null,
+      "description": "Localisation des patinoires.Source : BD Topo mars 2026",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -2439,18 +2336,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -2495,6 +2380,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -2507,7 +2396,7 @@
     "POI.SPORT.RIDING$GEOPORTAIL:OGC:WMS": {
       "name": "POI.SPORT.RIDING",
       "title": "Centre équestres",
-      "description": null,
+      "description": "Localisation des centres équestres. Source des données : BD Topo mars 2026",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -2562,18 +2451,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -2618,6 +2495,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -2630,7 +2511,7 @@
     "POI.SPORT.STADIUM$GEOPORTAIL:OGC:WMS": {
       "name": "POI.SPORT.STADIUM",
       "title": "Stades",
-      "description": null,
+      "description": "Localisation des stades. Source : BD Topo mars 2026",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -2685,18 +2566,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -2741,6 +2610,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -2753,7 +2626,7 @@
     "POI.SPORT.VELODROME$GEOPORTAIL:OGC:WMS": {
       "name": "POI.SPORT.VELODROME",
       "title": "Vélodromes",
-      "description": null,
+      "description": "Localisation des vélodromes. Source : BD Topo mars 2026",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -2808,18 +2681,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -2864,6 +2725,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -2876,7 +2741,7 @@
     "POI.SPORT.WATER$GEOPORTAIL:OGC:WMS": {
       "name": "POI.SPORT.WATER",
       "title": "Piscines",
-      "description": null,
+      "description": "Localisation des piscines. Source des données : BD Topo mars 2026",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -2931,18 +2796,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -2987,6 +2840,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -2998,8 +2855,8 @@
     },
     "STATIONSCLASSEES$GEOPORTAIL:OGC:WMS": {
       "name": "STATIONSCLASSEES",
-      "title": "STATIONS_CLASSEES édition 2026-09-01",
-      "description": null,
+      "title": "STATIONS_CLASSEES édition 2026-12-01",
+      "description": "STATIONS_CLASSEES édition 2026-12-01",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -3063,18 +2920,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -3119,6 +2964,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -3130,8 +2979,8 @@
     },
     "STATIONSVERTES$GEOPORTAIL:OGC:WMS": {
       "name": "STATIONSVERTES",
-      "title": "STATIONS_VERTES édition 2026-09-01",
-      "description": null,
+      "title": "STATIONS_VERTES édition 2026-12-01",
+      "description": "STATIONS_VERTES édition 2026-12-01",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -3195,18 +3044,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -3251,6 +3088,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -3263,7 +3104,7 @@
     "STATISTICALUNITS.IRIS$GEOPORTAIL:OGC:WMS": {
       "name": "STATISTICALUNITS.IRIS",
       "title": "Contours géométriques des IRIS de l'INSEE à moyenne échelle",
-      "description": null,
+      "description": "Contours géométriques des IRIS de l'INSEE. Sourecs: INSEE, IGN 2026-01-01",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -3327,18 +3168,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -3383,6 +3212,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -3395,7 +3228,7 @@
     "STATISTICALUNITS.IRIS.PE$GEOPORTAIL:OGC:WMS": {
       "name": "STATISTICALUNITS.IRIS.PE",
       "title": "Contours géométriques des IRIS de l'INSEE à petite échelle",
-      "description": null,
+      "description": "Contours géométriques des IRIS de l'INSEE. Sources: INSEE, IGN 2026-01-01",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -3459,18 +3292,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -3515,6 +3336,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -3527,7 +3352,7 @@
     "STATISTICALUNITS.IRISGE$GEOPORTAIL:OGC:WMS": {
       "name": "STATISTICALUNITS.IRISGE",
       "title": "Contours géométriques des IRIS de l'INSEE à grande échelle",
-      "description": null,
+      "description": "Contours géométriques des IRIS de l'INSEE à grande échelle sur toute la France ; édition 2026-01-01",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -3549,12 +3374,12 @@
       "queryable": true,
       "metadata": [
         {
-          "format": "application/xml",
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_IRIS-GE"
-        },
-        {
           "format": "text/html",
           "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_IRIS-GE"
+        },
+        {
+          "format": "application/xml",
+          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_IRIS-GE"
         }
       ],
       "styles": [
@@ -3591,18 +3416,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -3647,6 +3460,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -3658,16 +3475,16 @@
     },
     "TRACES.RANDO.HIVERNALE$GEOPORTAIL:OGC:WMS": {
       "name": "TRACES.RANDO.HIVERNALE",
-      "title": "Trace de randonnée hivernale (à ski, à raquette)",
-      "description": null,
+      "title": "Trace de randonnée hivernale (à ski, à raquette) ; édition 2026-11-12",
+      "description": "Trace de randonnée hivernale (à ski, à raquette) ; édition : 2026-11-12",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
         "bbox": {
-          "left": 5.0,
-          "right": 7.5,
-          "top": 47.0,
-          "bottom": 44.0
+          "left": -63.28125,
+          "right": 55.8984375,
+          "top": 53.49476562,
+          "bottom": -21.59726562
         }
       },
       "serviceParams": {
@@ -3723,18 +3540,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -3779,6 +3584,10 @@
           "current": false
         },
         {
+          "name": "text/html; subtype=openlayers10",
+          "current": false
+        },
+        {
           "name": "text/html; subtype=openlayers2",
           "current": false
         },
@@ -3790,8 +3599,8 @@
     },
     "VILLAGESETAPE$GEOPORTAIL:OGC:WMS": {
       "name": "VILLAGESETAPE",
-      "title": "VILLAGES_ETAPE édition 2026-09-01",
-      "description": null,
+      "title": "VILLAGES_ETAPE édition 2026-12-01",
+      "description": "VILLAGES_ETAPE édition 2026-12-01",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -3855,18 +3664,6 @@
           "current": false
         },
         {
-          "name": "application/vnd.google-earth.kml+xml",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kml+xml;mode=networklink",
-          "current": false
-        },
-        {
-          "name": "application/vnd.google-earth.kmz",
-          "current": false
-        },
-        {
           "name": "image/geotiff",
           "current": false
         },
@@ -3908,6 +3705,10 @@
         },
         {
           "name": "text/html; subtype=openlayers",
+          "current": false
+        },
+        {
+          "name": "text/html; subtype=openlayers10",
           "current": false
         },
         {
@@ -4959,7 +4760,7 @@
     "LABELS.TOURISTIQUES:communes_touristiques$GEOPORTAIL:OGC:WFS": {
       "name": "LABELS.TOURISTIQUES:communes_touristiques",
       "title": "Communes touristiques",
-      "description": "Communes touristiques ; Édition 2026-03-01",
+      "description": "Communes touristiques ; Édition 2026-12-01",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -5099,7 +4900,7 @@
     "LABELS.TOURISTIQUES:stations_classees$GEOPORTAIL:OGC:WFS": {
       "name": "LABELS.TOURISTIQUES:stations_classees",
       "title": "Stations classées",
-      "description": "Stations classées ; Édition 2026-03-01",
+      "description": "Stations classées ; Édition 2026-12-01",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -5127,7 +4928,7 @@
     "LABELS.TOURISTIQUES:stations_vertes$GEOPORTAIL:OGC:WFS": {
       "name": "LABELS.TOURISTIQUES:stations_vertes",
       "title": "Stations vertes",
-      "description": "Stations vertes ; Édition 2026-03-01",
+      "description": "Stations vertes ; Édition 2026-12-01",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -5155,7 +4956,7 @@
     "TRACES.RANDO.HIVERNALE:traces_rando_hivernale$GEOPORTAIL:OGC:WFS": {
       "name": "TRACES.RANDO.HIVERNALE:traces_rando_hivernale",
       "title": "Trace de randonnée hivernale (à ski, à raquette)",
-      "description": "Trace de randonnée hivernale (à ski, à raquette) ; Édition 2025-12-10",
+      "description": "Trace de randonnée hivernale (à ski, à raquette) ; Édition 2026-11-12",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -5183,7 +4984,7 @@
     "LABELS.TOURISTIQUES:villages_etape$GEOPORTAIL:OGC:WFS": {
       "name": "LABELS.TOURISTIQUES:villages_etape",
       "title": "Villages étape",
-      "description": "Villages étape ; Édition 2026-03-01",
+      "description": "Villages étape ; Édition 2026-12-01",
       "globalConstraint": {
         "minScaleDenominator": 0.0,
         "maxScaleDenominator": 62236752975597,
@@ -5207,6 +5008,63 @@
       "styles": [],
       "legends": [],
       "formats": []
+    },
+    "IGNF-TRACES-RANDO-HIVERNALE$GEOPORTAIL:GPP:TMS": {
+      "hidden": true,
+      "queryable": false,
+      "serviceParams": {
+        "id": "GPP:TMS",
+        "version": "1.0.0",
+        "serverUrl": {
+          "cartovecto": "https://data.geopf.fr/tms/1.0.0/"
+        }
+      },
+      "name": "IGNF-TRACES-RANDO-HIVERNALE",
+      "title": "IGNF-TRACES-RANDO-HIVERNALE",
+      "description": "Traces de randonnée hivernale (à ski, à raquette) ; édition : 2026-11-12",
+      "formats": [
+        {
+          "current": true,
+          "name": "application/x-protobuf"
+        }
+      ],
+      "metadata": [
+        {
+          "name": "PETZL_TRACES-RANDO-HIVERNALE",
+          "title": "PETZL_TRACES-RANDO-HIVERNALE",
+          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/PETZL_TRACES-RANDO-HIVERNALE"
+        },
+        {
+          "name": "traces-rando-hivernale",
+          "title": "traces-rando-hivernale",
+          "url": "https://data.geopf.fr/annexes/ressources/vectorTiles/styles/TRACES-RANDO-HIVERNALE/traces-rando-hivernale.json"
+        },
+        {
+          "name": "2",
+          "title": "2",
+          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=PETZL_TRACES-RANDO-HIVERNALE"
+        }
+      ],
+      "styles": [
+        {
+          "name": "traces-rando-hivernale",
+          "title": "traces-rando-hivernale",
+          "current": true,
+          "url": "https://data.geopf.fr/annexes/ressources/vectorTiles/styles/TRACES-RANDO-HIVERNALE/traces-rando-hivernale.json"
+        }
+      ],
+      "globalConstraint": {
+        "crs": "EPSG:3857",
+        "bbox": {
+          "left": -7044436.526761843,
+          "right": 6222585.598639628,
+          "top": 7075045.736453814,
+          "bottom": -2463240.297412349
+        },
+        "minScaleDenominator": 139770566.0071793,
+        "maxScaleDenominator": 2132.7295838497826
+      },
+      "defaultProjection": "EPSG:3857"
     }
   },
   "tileMatrixSets": {
@@ -6506,312 +6364,6 @@
         }
       }
     },
-    "2154_5cm_0_22": {
-      "projection": "EPSG:2154",
-      "nativeResolutions": [
-        "209715.2",
-        "104857.6",
-        "52428.8",
-        "26214.4",
-        "13107.2",
-        "6553.6",
-        "3276.8",
-        "1638.4",
-        "819.2",
-        "409.6",
-        "204.8",
-        "102.4",
-        "51.2",
-        "25.6",
-        "12.8",
-        "6.4",
-        "3.2",
-        "1.6",
-        "0.8",
-        "0.4",
-        "0.2",
-        "0.1",
-        "0.05"
-      ],
-      "tileMatrices": {
-        "0": {
-          "matrixId": "0",
-          "matrixHeight": 1,
-          "matrixWidth": 1,
-          "scaleDenominator": 748982857.1428572,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "1": {
-          "matrixId": "1",
-          "matrixHeight": 1,
-          "matrixWidth": 1,
-          "scaleDenominator": 374491428.5714286,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "2": {
-          "matrixId": "2",
-          "matrixHeight": 1,
-          "matrixWidth": 1,
-          "scaleDenominator": 187245714.2857143,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "3": {
-          "matrixId": "3",
-          "matrixHeight": 2,
-          "matrixWidth": 1,
-          "scaleDenominator": 93622857.14285715,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "4": {
-          "matrixId": "4",
-          "matrixHeight": 4,
-          "matrixWidth": 1,
-          "scaleDenominator": 46811428.571428575,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "5": {
-          "matrixId": "5",
-          "matrixHeight": 7,
-          "matrixWidth": 1,
-          "scaleDenominator": 23405714.285714287,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "6": {
-          "matrixId": "6",
-          "matrixHeight": 13,
-          "matrixWidth": 2,
-          "scaleDenominator": 11702857.142857144,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "7": {
-          "matrixId": "7",
-          "matrixHeight": 26,
-          "matrixWidth": 4,
-          "scaleDenominator": 5851428.571428572,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "8": {
-          "matrixId": "8",
-          "matrixHeight": 52,
-          "matrixWidth": 7,
-          "scaleDenominator": 2925714.285714286,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "9": {
-          "matrixId": "9",
-          "matrixHeight": 103,
-          "matrixWidth": 13,
-          "scaleDenominator": 1462857.142857143,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "10": {
-          "matrixId": "10",
-          "matrixHeight": 206,
-          "matrixWidth": 25,
-          "scaleDenominator": 731428.5714285715,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "11": {
-          "matrixId": "11",
-          "matrixHeight": 411,
-          "matrixWidth": 50,
-          "scaleDenominator": 365714.28571428574,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "12": {
-          "matrixId": "12",
-          "matrixHeight": 822,
-          "matrixWidth": 99,
-          "scaleDenominator": 182857.14285714287,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "13": {
-          "matrixId": "13",
-          "matrixHeight": 1643,
-          "matrixWidth": 197,
-          "scaleDenominator": 91428.57142857143,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "14": {
-          "matrixId": "14",
-          "matrixHeight": 3285,
-          "matrixWidth": 394,
-          "scaleDenominator": 45714.28571428572,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "15": {
-          "matrixId": "15",
-          "matrixHeight": 6569,
-          "matrixWidth": 788,
-          "scaleDenominator": 22857.14285714286,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "16": {
-          "matrixId": "16",
-          "matrixHeight": 13138,
-          "matrixWidth": 1575,
-          "scaleDenominator": 11428.57142857143,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "17": {
-          "matrixId": "17",
-          "matrixHeight": 26276,
-          "matrixWidth": 3150,
-          "scaleDenominator": 5714.285714285715,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "18": {
-          "matrixId": "18",
-          "matrixHeight": 52552,
-          "matrixWidth": 6300,
-          "scaleDenominator": 2857.1428571428573,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "19": {
-          "matrixId": "19",
-          "matrixHeight": 105102,
-          "matrixWidth": 12600,
-          "scaleDenominator": 1428.5714285714287,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "20": {
-          "matrixId": "20",
-          "matrixHeight": 210205,
-          "matrixWidth": 25200,
-          "scaleDenominator": 714.2857142857143,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "21": {
-          "matrixId": "21",
-          "matrixHeight": 420409,
-          "matrixWidth": 50400,
-          "scaleDenominator": 357.14285714285717,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "22": {
-          "matrixId": "22",
-          "matrixHeight": 840818,
-          "matrixWidth": 100800,
-          "scaleDenominator": 178.57142857142858,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        }
-      }
-    },
     "2154_5cm_10_18": {
       "projection": "EPSG:2154",
       "nativeResolutions": [
@@ -7227,78 +6779,6 @@
           "matrixHeight": 840818,
           "matrixWidth": 100800,
           "scaleDenominator": 178.57142857142858,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        }
-      }
-    },
-    "2154_5cm_16_20": {
-      "projection": "EPSG:2154",
-      "nativeResolutions": [
-        "3.2",
-        "1.6",
-        "0.8",
-        "0.4",
-        "0.2"
-      ],
-      "tileMatrices": {
-        "16": {
-          "matrixId": "16",
-          "matrixHeight": 13138,
-          "matrixWidth": 1575,
-          "scaleDenominator": 11428.57142857143,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "17": {
-          "matrixId": "17",
-          "matrixHeight": 26276,
-          "matrixWidth": 3150,
-          "scaleDenominator": 5714.285714285715,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "18": {
-          "matrixId": "18",
-          "matrixHeight": 52552,
-          "matrixWidth": 6300,
-          "scaleDenominator": 2857.1428571428573,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "19": {
-          "matrixId": "19",
-          "matrixHeight": 105102,
-          "matrixWidth": 12600,
-          "scaleDenominator": 1428.5714285714287,
-          "tileHeight": 256,
-          "tileWidth": 256,
-          "topLeftCorner": {
-            "x": 0.0,
-            "y": 12000000.0
-          }
-        },
-        "20": {
-          "matrixId": "20",
-          "matrixHeight": 210205,
-          "matrixWidth": 25200,
-          "scaleDenominator": 714.2857142857143,
           "tileHeight": 256,
           "tileWidth": 256,
           "topLeftCorner": {
