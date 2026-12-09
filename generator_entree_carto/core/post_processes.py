@@ -4,6 +4,8 @@ def filter_layers(layers_dict, verbose=False):
     Ce code sélectionne uniquement les couches 
     - dont la projection n’est pas LAMB93 ou EPSG:2154 et 
     - dont le type de service est WMTS, WMS ou TMS.
+    - sauf les couches WMTS dont l’unique format est image/x-bil;bits=32.
+    - définit le style courant uniquement pour les WMS avec BIL32, PNG et plusieurs styles.
     
     Args:
         layers_dict (dict): Dictionnaire des couches à filtrer
@@ -32,6 +34,44 @@ def filter_layers(layers_dict, verbose=False):
             if verbose:
                 print(f"Exclusion {layer_id} : service {service_id}")
             continue
+
+        formats = layer.get("formats", [])
+        if (
+            "WMTS" in service_id
+            and isinstance(formats, list)
+            and len(formats) == 1
+            and isinstance(formats[0], dict)
+            and formats[0].get("name") == "image/x-bil;bits=32"
+        ):
+            if verbose:
+                print(f"Exclusion {layer_id} : unique format image/x-bil;bits=32")
+            continue
+
+        if "WMS" in service_id:
+            styles = layer.get("styles", [])
+            if isinstance(formats, list) and isinstance(styles, list) and styles:
+                format_names = {
+                    format_config.get("name")
+                    for format_config in formats
+                    if isinstance(format_config, dict)
+                }
+                if (
+                    {"image/x-bil;bits=32", "image/png"}.issubset(format_names)
+                    and len(styles) > 1
+                ):
+                    current_style_index = next(
+                        (
+                            index
+                            for index, style in enumerate(styles)
+                            if isinstance(style, dict)
+                            and style.get("name") not in (None, "", "normal")
+                        ),
+                        None,
+                    )
+                    if current_style_index is not None:
+                        for index, style in enumerate(styles):
+                            if isinstance(style, dict):
+                                style["current"] = index == current_style_index
 
         # Si les deux conditions sont OK, on garde la couche
         filtered_layers[layer_id] = layer
