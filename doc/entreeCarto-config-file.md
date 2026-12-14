@@ -162,20 +162,20 @@ Ce document explique pas à pas comment ce fichier est généré.
 ## 🗺️ Schéma simplifié du workflow
 
 ```
-        ┌──────────────┐
-        │ WMS/WMTS/TMS │
-        │ Capabilities │
-        └──────┬───────┘
-               │
-               ▼
-      ┌───────────────────┐
-      │ merge_configs()   │
-      │ (config_merger.py)│
-      └──────┬────────────┘
+      ┌──────────────┐
+      │ WMS/WMTS/TMS │
+      │ Capabilities │
+      └──────┬───────┘
              │
-   ┌─────────▼─────────┐
+             ▼
+    ┌───────────────────┐
+    │ merge_configs()   │
+    │ (config_merger.py)│
+    └────────┬──────────┘
+             │
+   ┌─────────▼──────────┐
    │  merged_config     │
-   └─────────┬─────────┘
+   └─────────┬──────────┘
              │
    ┌─────────▼─────────┐
    │  Enrichissement   │
@@ -183,10 +183,10 @@ Ce document explique pas à pas comment ce fichier est généré.
    │   getEdito + mtd) │
    └─────────┬─────────┘
              │
-   ┌─────────▼─────────┐
+   ┌─────────▼──────────┐
    │ Nettoyage/filtrage │
    │ + conversion thèmes│
-   └─────────┬─────────┘
+   └─────────┬──────────┘
              │
              ▼
    📄 dist/entreeCarto.json

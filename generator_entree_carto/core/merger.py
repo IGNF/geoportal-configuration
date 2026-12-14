@@ -79,22 +79,32 @@ def merge_layer_infos(layer, merged_item, verbose=False):
     }
 
     # INFO :
-    # Recherche de la vignette dans les métadonnées
+    # Recherche de la vignette dans extra, puis dans les métadonnées
     # Si une vignette est disponible et valide dans le fichier edito.json, 
     # elle a priorité sur celle des métadonnées
     layerThumbnail = None
+    
+    # Recherche de la vignette dans les métadonnées
     for url in merged_item["metadata_urls"]:
         thumbnail = get_valid_thumbnail_from_mtd(url, 360, 360, verbose=verbose)
         if thumbnail is not None:
             layerThumbnail = thumbnail
             break  # On s'arrête dès qu'on trouve une vignette valide
     
+    # Recherche de la vignette dans extra._search.thumbnail
+    if 'extra' in merged_item and '_search' in merged_item['extra'] and 'thumbnail' in merged_item['extra']['_search']:
+        layerThumbnail = merged_item['extra']['_search']['thumbnail']
+        
     if layerThumbnail:
         props["thumbnail"] = layerThumbnail
+        
+    # Recherche de la vignette dans l'edito.json !
     if 'thumbnail' in merged_item:
         image = get_image_dimensions(merged_item["thumbnail"])
         if image and image['width'] <= 360 and image['height'] <= 360:
             props["thumbnail"] = merged_item["thumbnail"]
+    
+    # Fusion des thématiques, producteurs et URLs de métadonnées
     if 'theme' in merged_item:
         props["thematic"] = list(
             set(list(map(str.strip, merged_item["theme"].split(','))) + 

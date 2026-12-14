@@ -4,8 +4,8 @@
 
 Dans le fichier `thumbnail.py`, les caractéristiques attendues pour une imagette (thumbnail) sont :
 
-- Largeur maximale : `max_width` (par exemple 60 px, selon le commentaire)
-- Hauteur maximale : `max_height` (par exemple 60 px)
+- Largeur maximale : `max_width` (360 px lors de la génération d'entrée carto)
+- Hauteur maximale : `max_height` (360 px lors de la génération d'entrée carto)
 - Formats supportés : PNG, GIF, JPEG, WebP
 - L’image doit être accessible via une URL extraite des métadonnées (balise `graphicOverview`)
 - L’image est considérée valide si :  
@@ -14,6 +14,14 @@ Dans le fichier `thumbnail.py`, les caractéristiques attendues pour une imagett
 
 La fonction `get_valid_thumbnail_from_mtd` retourne l’URL de la première image respectant ces critères, sinon `None`.  
 La détection du format et des dimensions se fait automatiquement via la fonction `get_image_dimensions`.
+
+Dans un résultat du service de recherche, `extra._search.thumbnail`, s'il est
+présent, remplace la vignette des métadonnées sans contrôle de dimensions.
+Un `thumbnail` valide à la racine du résultat prend ensuite priorité. Une
+vignette non vide dans `layers[identifiant_de_couche].thumbnail` de l'édito les
+remplace enfin, sans contrôle de dimensions à cette étape.
+Enfin, `extractor-thumbnails/thumbnails.py` ne complète que les vignettes encore
+vides avec des images locales. Voir le [workflow de génération](entreeCarto-config-file.md).
 
 ## y'a t il aussi une notion de taille ?
 

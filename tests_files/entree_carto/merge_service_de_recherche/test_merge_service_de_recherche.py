@@ -4,6 +4,8 @@ from .. import test_setup
 
 import unittest
 import json
+from unittest.mock import patch
+from generator_entree_carto.core import merger
 from generator_entree_carto.core.merger import merge_service_de_recherche_infos
 from generator_entree_carto.core.requester import searchMtdUrls
 
@@ -49,6 +51,73 @@ class TestMergeServiceDeRecherche(unittest.TestCase):
             self.search_merged["layers"]["adminexpress-kdep-jpb-test-raster_wmts$GEOPORTAIL:OGC:WMTS"]["thumbnail"],
             self.excepted_search_merged["layers"]["adminexpress-kdep-jpb-test-raster_wmts$GEOPORTAIL:OGC:WMTS"]["thumbnail"]
         )
+
+
+class TestExtraThumbnail(unittest.TestCase):
+    def setUp(self):
+        self.layer_id = "TEST$GEOPORTAIL:OGC:WMTS"
+        self.config = {"layers": {self.layer_id: {"name": "TEST"}}}
+        self.result = {
+            "layer_name": "TEST",
+            "type": "WMTS",
+            "metadata_urls": ["https://example.test/metadata"],
+        }
+
+    @patch.object(merger, "get_valid_thumbnail_from_mtd", return_value="metadata.png")
+    def test_extra_thumbnail_takes_priority_over_metadata(self, metadata_thumbnail):
+        self.result["extra"] = {"_search": {"thumbnail": "extra.png"}}
+
+        for metadata in ("metadata.png", None):
+            with self.subTest(metadata=metadata):
+                metadata_thumbnail.return_value = metadata
+                merger.merge_service_de_recherche_infos([self.result], self.config)
+                self.assertEqual(self.config["layers"][self.layer_id]["thumbnail"], "extra.png")
+        self.assertEqual(metadata_thumbnail.call_count, 2)
+        metadata_thumbnail.assert_called_with("https://example.test/metadata", 360, 360, verbose=False)
+
+    @patch.object(merger, "get_valid_thumbnail_from_mtd", return_value="metadata.png")
+    def test_missing_extra_thumbnail_keeps_metadata(self, metadata_thumbnail):
+        for extra in (None, {}, {"_search": {}}):
+            with self.subTest(extra=extra):
+                result = dict(self.result)
+                if extra is not None:
+                    result["extra"] = extra
+                layer = {}
+                merger.merge_layer_infos(layer, result)
+                self.assertEqual(layer["thumbnail"], "metadata.png")
+
+    @patch.object(merger, "get_valid_thumbnail_from_mtd", return_value="metadata.png")
+    @patch.object(merger, "get_image_dimensions")
+    def test_top_level_thumbnail_only_overrides_extra_when_valid(
+        self, image_dimensions, metadata_thumbnail
+    ):
+        self.result["extra"] = {"_search": {"thumbnail": "extra.png"}}
+        self.result["thumbnail"] = "search.png"
+        for dimensions, expected in (
+            ({"width": 360, "height": 360}, "search.png"),
+            ({"width": 361, "height": 360}, "extra.png"),
+            ({"width": 360, "height": 361}, "extra.png"),
+            (None, "extra.png"),
+        ):
+            with self.subTest(dimensions=dimensions):
+                image_dimensions.return_value = dimensions
+                layer = {}
+                merger.merge_layer_infos(layer, self.result)
+                self.assertEqual(layer["thumbnail"], expected)
+
+    @patch.object(merger, "get_valid_thumbnail_from_mtd", return_value="metadata.png")
+    def test_editorial_thumbnail_overrides_extra(self, metadata_thumbnail):
+        self.result["extra"] = {"_search": {"thumbnail": "extra.png"}}
+        merger.merge_service_de_recherche_infos([self.result], self.config)
+        self.assertEqual(self.config["layers"][self.layer_id]["thumbnail"], "extra.png")
+
+        merger.merge_edito(
+            {"layers": {self.layer_id: {"thumbnail": "editorial.png"}}},
+            self.config,
+        )
+
+        self.assertEqual(self.config["layers"][self.layer_id]["thumbnail"], "editorial.png")
+
 
 if __name__ == '__main__':
     unittest.main()
