@@ -170,6 +170,52 @@ def add_layers_default_values(layers, verbose=False):
             layer["base"] = False
     return layers
 
+def _not_empty(value):
+    """Vrai si value est une chaîne non vide (hors espaces) ou une liste contenant au moins un élément non vide."""
+    if isinstance(value, str):
+        return value.strip() != ""
+    if isinstance(value, list):
+        return any(_not_empty(v) if isinstance(v, str) else v is not None for v in value)
+    return False
+
+def set_layers_priority(layers, verbose=False):
+    """
+    Calcule le champ priority de chaque couche.
+
+    Règles (la première qui s'applique gagne) :
+      - priority déjà présente : valeur fournie par l'édito, conservée (seule source de la valeur 2)
+      - base à true : 1
+      - thumbnail ET metadata_urls ET description non vides : 3
+      - thumbnail OU metadata_urls non vide : 4
+      - sinon : 0
+
+    Args:
+        layers (dict): Dictionnaire des couches à traiter
+        verbose (bool): Affiche les infos de calcul si True
+    Returns:
+        dict: Les couches avec le champ priority renseigné
+    """
+    for layerID, layer in layers.items():
+        if layer.get("priority") is not None:
+            if verbose:
+                print(f"Priorité éditoriale conservée pour la couche {layerID} : {layer['priority']}")
+            continue
+        has_thumbnail = _not_empty(layer.get("thumbnail"))
+        has_metadata = _not_empty(layer.get("metadata_urls"))
+        has_description = _not_empty(layer.get("description"))
+        if layer.get("base") is True:
+            priority = 1
+        elif has_thumbnail and has_metadata and has_description:
+            priority = 3
+        elif has_thumbnail or has_metadata:
+            priority = 4
+        else:
+            priority = 0
+        layer["priority"] = priority
+        if verbose:
+            print(f"Priorité calculée pour la couche {layerID} : {priority}")
+    return layers
+
 def convert_thematic(layers, convert_table, verbose=False, edito=None):
     """
     Remplace les identifiants de thématiques par leur nom dans chaque couche.

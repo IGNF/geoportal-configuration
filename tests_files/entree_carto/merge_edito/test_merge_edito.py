@@ -40,6 +40,12 @@ class TestMergeServiceDeRecherche(unittest.TestCase):
     def test_has_base_key(self):
         self.assertEqual("base" in self.edito_merged["layers"]["hydro_ardennes_pyramide_raster_wmts$GEOPORTAIL:OGC:WMTS"], True)
 
+    def test_edito_priority_is_kept(self):
+        self.assertEqual(self.edito_merged["layers"]["INRA.CARTE.SOLS$GEOPORTAIL:OGC:WMTS"]["priority"], 2)
+
+    def test_no_priority_without_edito_value(self):
+        self.assertNotIn("priority", self.edito_merged["layers"]["hydro_ardennes_pyramide_raster_wmts$GEOPORTAIL:OGC:WMTS"])
+
     def test_add_other_edito_key(self):
         self.assertEqual("thematics" in self.edito_merged, True)
     

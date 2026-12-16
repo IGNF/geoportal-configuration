@@ -166,6 +166,11 @@ def merge_layer_edito_infos(layer, merged_item, verbose=False):
         props["base"] = merged_item["base"]
     elif 'base' in layer:
         props["base"] = layer["base"]
+
+    # priority : posée uniquement si l'édito la fournit (toujours prioritaire).
+    # Sinon, elle est calculée plus tard par set_layers_priority.
+    if merged_item.get('priority') is not None:
+        props["priority"] = merged_item["priority"]
     
     if 'title' in merged_item and merged_item['title']:
         props["title"] = merged_item["title"]

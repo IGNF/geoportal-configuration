@@ -6,7 +6,7 @@ from datetime import datetime
 
 
 from core.requester import getEdito, searchMtdUrls
-from core.post_processes import filter_specific_duplicates, filter_layers, add_layers_default_values, convert_thematic, filter_thematic, setZoomConstraint
+from core.post_processes import filter_specific_duplicates, filter_layers, add_layers_default_values, set_layers_priority, convert_thematic, filter_thematic, setZoomConstraint
 from core.merger import merge_edito, merge_service_de_recherche_infos, get_max_workers
 
 def getTime(verbose=False):
@@ -108,6 +108,8 @@ class GenerateEntreeCarto:
         data["layers"] = filter_layers(data["layers"], verbose=verbose)
         # Ajoute les valeurs par défaut
         data["layers"] = add_layers_default_values(data["layers"], verbose=verbose)
+        # Calcule la priorité des couches (la valeur de l'édito reste prioritaire)
+        data["layers"] = set_layers_priority(data["layers"], verbose=verbose)
         # Filtre les couches WMS qui dupliquent une couche WMTS
         data["layers"] = filter_specific_duplicates(data["layers"], verbose=verbose)
         # Convertit les thématiques

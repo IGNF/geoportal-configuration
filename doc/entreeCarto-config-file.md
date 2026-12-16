@@ -53,6 +53,13 @@ Ce document explique pas à pas comment ce fichier est généré.
   * `"thematic": ["Autres"]`,
   * `"base": False`.
 * Les champs `producer` et `thematic` sont toujours transformés en **listes** pour homogénéité.
+* Le champ `priority` est calculé ensuite (`post_processes.py → set_layers_priority`), la première règle qui s'applique l'emporte :
+
+  1. `priority` renseigné dans l'édito → valeur de l'édito, toujours prioritaire (la valeur `2` est réservée à l'éditorial),
+  2. `"base": true` → `1`,
+  3. `thumbnail` **et** `metadata_urls` **et** `description` non vides → `3`,
+  4. `thumbnail` **ou** `metadata_urls` non vide → `4`,
+  5. sinon → `0`.
 
 ---
 
@@ -238,6 +245,7 @@ Ce document explique pas à pas comment ce fichier est généré.
   "producer": ["IGN"],
   "thematic": ["Cartographie de base"],
   "base": true,
+  "priority": 0,
   "thumbnail": "http://cartes.gouv.fr/annexes/url-vignette.png"
 }
 ```
