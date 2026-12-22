@@ -2,13 +2,10 @@
   "generalOptions": {
     "apiKeys": {
       "ortho": [
-        "HR.ORTHOIMAGERY.ORTHOPHOTOS$GEOPORTAIL:OGC:WMTS",
         "ORTHOIMAGERY.ORTHOPHOS.RESTRICTEDAREAS$GEOPORTAIL:OGC:WMTS",
         "ORTHOIMAGERY.ORTHOPHOTOS$GEOPORTAIL:OGC:WMTS",
-        "ORTHOIMAGERY.ORTHOPHOTOS.BDORTHO$GEOPORTAIL:OGC:WMTS",
         "ORTHOIMAGERY.ORTHOPHOTOS.COAST2000$GEOPORTAIL:OGC:WMTS",
         "ORTHOIMAGERY.ORTHOPHOTOS.ILESDUNORD$GEOPORTAIL:OGC:WMTS",
-        "ORTHOIMAGERY.ORTHOPHOTOS.IRC$GEOPORTAIL:OGC:WMTS",
         "ORTHOIMAGERY.ORTHOPHOTOS.IRC-EXPRESS.2024$GEOPORTAIL:OGC:WMTS",
         "ORTHOIMAGERY.ORTHOPHOTOS.IRC-EXPRESS.2025$GEOPORTAIL:OGC:WMTS",
         "ORTHOIMAGERY.ORTHOPHOTOS.IRC-EXPRESS.2026$GEOPORTAIL:OGC:WMTS",
@@ -46,149 +43,6 @@
     }
   },
   "layers": {
-    "HR.ORTHOIMAGERY.ORTHOPHOTOS$GEOPORTAIL:OGC:WMTS": {
-      "name": "HR.ORTHOIMAGERY.ORTHOPHOTOS",
-      "title": "Ortho 20 cm",
-      "description": "Le produit BD ORTHO® V3 est une collection de mosaïques d'orthophotographies numériques en couleurs ou en Infra Rouge couleurs, rectifiées dans la projection adaptée au territoire couvert. La BD ORTHO® V3 se compose d'images numériques (sans habillage ni surcharge) et d'indications de géoréférencement. Le contenu informationnel permet localement une utilisation jusqu'au 1 :2,000ième pour mettre en valeur le territoire, enrichir la visualisation des données et des projets. Date de prise de vue aérienne disponible via cet url: https://data.geopf.fr/annexes/ressources/fiches/photographies-aeriennes-RVB/geoportail_dates_des_prises_de_vues_aeriennes-RVB.pdf",
-      "globalConstraint": {
-        "maxScaleDenominator": 8735660.375448715,
-        "minScaleDenominator": 1066.364791924893,
-        "bbox": {
-          "left": -180.0,
-          "right": 180.0,
-          "top": 80.0,
-          "bottom": -80.0
-        }
-      },
-      "serviceParams": {
-        "id": "OGC:WMTS",
-        "version": "1.0.0",
-        "serverUrl": {
-          "ortho": "https://data.geopf.fr/wmts"
-        }
-      },
-      "defaultProjection": "EPSG:3857",
-      "wmtsOptions": {
-        "tileMatrixSetLink": "PM_6_19",
-        "tileMatrixSetLimits": {
-          "6": {
-            "minTileRow": "7",
-            "maxTileRow": "56",
-            "minTileCol": "0",
-            "maxTileCol": "63"
-          },
-          "7": {
-            "minTileRow": "14",
-            "maxTileRow": "113",
-            "minTileCol": "0",
-            "maxTileCol": "127"
-          },
-          "8": {
-            "minTileRow": "28",
-            "maxTileRow": "227",
-            "minTileCol": "0",
-            "maxTileCol": "255"
-          },
-          "9": {
-            "minTileRow": "57",
-            "maxTileRow": "454",
-            "minTileCol": "0",
-            "maxTileCol": "511"
-          },
-          "10": {
-            "minTileRow": "114",
-            "maxTileRow": "909",
-            "minTileCol": "0",
-            "maxTileCol": "1023"
-          },
-          "11": {
-            "minTileRow": "229",
-            "maxTileRow": "1818",
-            "minTileCol": "0",
-            "maxTileCol": "2047"
-          },
-          "12": {
-            "minTileRow": "459",
-            "maxTileRow": "3636",
-            "minTileCol": "0",
-            "maxTileCol": "4095"
-          },
-          "13": {
-            "minTileRow": "919",
-            "maxTileRow": "7272",
-            "minTileCol": "0",
-            "maxTileCol": "8191"
-          },
-          "14": {
-            "minTileRow": "1839",
-            "maxTileRow": "14544",
-            "minTileCol": "0",
-            "maxTileCol": "16383"
-          },
-          "15": {
-            "minTileRow": "3678",
-            "maxTileRow": "29089",
-            "minTileCol": "0",
-            "maxTileCol": "32767"
-          },
-          "16": {
-            "minTileRow": "7357",
-            "maxTileRow": "58178",
-            "minTileCol": "0",
-            "maxTileCol": "65535"
-          },
-          "17": {
-            "minTileRow": "14714",
-            "maxTileRow": "116357",
-            "minTileCol": "0",
-            "maxTileCol": "131071"
-          },
-          "18": {
-            "minTileRow": "29428",
-            "maxTileRow": "232715",
-            "minTileCol": "0",
-            "maxTileCol": "262143"
-          },
-          "19": {
-            "minTileRow": "58856",
-            "maxTileRow": "465431",
-            "minTileCol": "0",
-            "maxTileCol": "524287"
-          }
-        }
-      },
-      "metadata": [
-        {
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO",
-          "format": ""
-        },
-        {
-          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO",
-          "format": ""
-        }
-      ],
-      "styles": [
-        {
-          "name": "normal",
-          "title": "Légende générique",
-          "current": true,
-          "url": null
-        }
-      ],
-      "legends": [
-        {
-          "format": "image/jpeg",
-          "url": "https://data.geopf.fr/annexes/ressources/legendes/LEGEND.jpg",
-          "minScaleDenominator": "200"
-        }
-      ],
-      "formats": [
-        {
-          "name": "image/jpeg",
-          "current": true
-        }
-      ]
-    },
     "ORTHOIMAGERY.ORTHOPHOS.RESTRICTEDAREAS$GEOPORTAIL:OGC:WMTS": {
       "name": "ORTHOIMAGERY.ORTHOPHOS.RESTRICTEDAREAS",
       "title": "Zones interdites à la captation aérienne des données",
@@ -463,11 +317,11 @@
       },
       "metadata": [
         {
-          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO",
+          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO",
           "format": ""
         },
         {
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO",
+          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO",
           "format": ""
         }
       ],
@@ -484,143 +338,6 @@
           "format": "image/png",
           "url": "https://data.geopf.fr/annexes/ressources/legendes/ORTHOIMAGERY-ORTHOPHOTOS-legend.png",
           "minScaleDenominator": "1000"
-        }
-      ],
-      "formats": [
-        {
-          "name": "image/jpeg",
-          "current": true
-        }
-      ]
-    },
-    "ORTHOIMAGERY.ORTHOPHOTOS.BDORTHO$GEOPORTAIL:OGC:WMTS": {
-      "name": "ORTHOIMAGERY.ORTHOPHOTOS.BDORTHO",
-      "title": "BD ORTHO® 50 cm",
-      "description": "Le produit BD ORTHO® est une collection de mosaïques d'orthophotographies numériques en couleurs ou en Infra Rouge couleurs, rectifiées dans la projection adaptée au territoire couvert. Date de prise de vue aérienne disponible via cet url: https://data.geopf.fr/annexes/ressources/fiches/photographies-aeriennes-RVB/geoportail_dates_des_prises_de_vues_aeriennes-RVB.pdf",
-      "globalConstraint": {
-        "maxScaleDenominator": 8735660.375448715,
-        "minScaleDenominator": 2132.7295838497826,
-        "bbox": {
-          "left": -180.0,
-          "right": 180.0,
-          "top": 80.0,
-          "bottom": -80.0
-        }
-      },
-      "serviceParams": {
-        "id": "OGC:WMTS",
-        "version": "1.0.0",
-        "serverUrl": {
-          "ortho": "https://data.geopf.fr/wmts"
-        }
-      },
-      "defaultProjection": "EPSG:3857",
-      "wmtsOptions": {
-        "tileMatrixSetLink": "PM_6_18",
-        "tileMatrixSetLimits": {
-          "6": {
-            "minTileRow": "7",
-            "maxTileRow": "56",
-            "minTileCol": "0",
-            "maxTileCol": "63"
-          },
-          "7": {
-            "minTileRow": "14",
-            "maxTileRow": "113",
-            "minTileCol": "0",
-            "maxTileCol": "127"
-          },
-          "8": {
-            "minTileRow": "28",
-            "maxTileRow": "227",
-            "minTileCol": "0",
-            "maxTileCol": "255"
-          },
-          "9": {
-            "minTileRow": "57",
-            "maxTileRow": "454",
-            "minTileCol": "0",
-            "maxTileCol": "511"
-          },
-          "10": {
-            "minTileRow": "114",
-            "maxTileRow": "909",
-            "minTileCol": "0",
-            "maxTileCol": "1023"
-          },
-          "11": {
-            "minTileRow": "229",
-            "maxTileRow": "1818",
-            "minTileCol": "0",
-            "maxTileCol": "2047"
-          },
-          "12": {
-            "minTileRow": "459",
-            "maxTileRow": "3636",
-            "minTileCol": "0",
-            "maxTileCol": "4095"
-          },
-          "13": {
-            "minTileRow": "919",
-            "maxTileRow": "7272",
-            "minTileCol": "0",
-            "maxTileCol": "8191"
-          },
-          "14": {
-            "minTileRow": "1839",
-            "maxTileRow": "14544",
-            "minTileCol": "0",
-            "maxTileCol": "16383"
-          },
-          "15": {
-            "minTileRow": "3678",
-            "maxTileRow": "29089",
-            "minTileCol": "0",
-            "maxTileCol": "32767"
-          },
-          "16": {
-            "minTileRow": "7357",
-            "maxTileRow": "58178",
-            "minTileCol": "0",
-            "maxTileCol": "65535"
-          },
-          "17": {
-            "minTileRow": "14714",
-            "maxTileRow": "116357",
-            "minTileCol": "0",
-            "maxTileCol": "131071"
-          },
-          "18": {
-            "minTileRow": "29428",
-            "maxTileRow": "232715",
-            "minTileCol": "0",
-            "maxTileCol": "262143"
-          }
-        }
-      },
-      "metadata": [
-        {
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO",
-          "format": ""
-        },
-        {
-          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO",
-          "format": ""
-        }
-      ],
-      "styles": [
-        {
-          "name": "normal",
-          "title": "Légende générique",
-          "current": true,
-          "url": null
-        }
-      ],
-      "legends": [
-        {
-          "format": "image/jpeg",
-          "url": "https://data.geopf.fr/annexes/ressources/legendes/LEGEND.jpg",
-          "minScaleDenominator": "200"
         }
       ],
       "formats": [
@@ -924,149 +641,6 @@
       "formats": [
         {
           "name": "image/png",
-          "current": true
-        }
-      ]
-    },
-    "ORTHOIMAGERY.ORTHOPHOTOS.IRC$GEOPORTAIL:OGC:WMTS": {
-      "name": "ORTHOIMAGERY.ORTHOPHOTOS.IRC",
-      "title": "BD ORTHO® IRC 20 cm",
-      "description": "BDORTHO en infrarouge fausses couleurs. Date de prise de vue aérienne disponible via cet url : https://data.geopf.fr/annexes/ressources/fiches/photographies-aeriennes-IRC/geoportail_dates_des_prises_de_vues_aeriennes-IRC.pdf",
-      "globalConstraint": {
-        "maxScaleDenominator": 8735660.375448715,
-        "minScaleDenominator": 1066.364791924893,
-        "bbox": {
-          "left": -180.0,
-          "right": 180.0,
-          "top": 80.0,
-          "bottom": -80.0
-        }
-      },
-      "serviceParams": {
-        "id": "OGC:WMTS",
-        "version": "1.0.0",
-        "serverUrl": {
-          "ortho": "https://data.geopf.fr/wmts"
-        }
-      },
-      "defaultProjection": "EPSG:3857",
-      "wmtsOptions": {
-        "tileMatrixSetLink": "PM_6_19",
-        "tileMatrixSetLimits": {
-          "6": {
-            "minTileRow": "7",
-            "maxTileRow": "56",
-            "minTileCol": "0",
-            "maxTileCol": "63"
-          },
-          "7": {
-            "minTileRow": "14",
-            "maxTileRow": "113",
-            "minTileCol": "0",
-            "maxTileCol": "127"
-          },
-          "8": {
-            "minTileRow": "28",
-            "maxTileRow": "227",
-            "minTileCol": "0",
-            "maxTileCol": "255"
-          },
-          "9": {
-            "minTileRow": "57",
-            "maxTileRow": "454",
-            "minTileCol": "0",
-            "maxTileCol": "511"
-          },
-          "10": {
-            "minTileRow": "114",
-            "maxTileRow": "909",
-            "minTileCol": "0",
-            "maxTileCol": "1023"
-          },
-          "11": {
-            "minTileRow": "229",
-            "maxTileRow": "1818",
-            "minTileCol": "0",
-            "maxTileCol": "2047"
-          },
-          "12": {
-            "minTileRow": "459",
-            "maxTileRow": "3636",
-            "minTileCol": "0",
-            "maxTileCol": "4095"
-          },
-          "13": {
-            "minTileRow": "919",
-            "maxTileRow": "7272",
-            "minTileCol": "0",
-            "maxTileCol": "8191"
-          },
-          "14": {
-            "minTileRow": "1839",
-            "maxTileRow": "14544",
-            "minTileCol": "0",
-            "maxTileCol": "16383"
-          },
-          "15": {
-            "minTileRow": "3678",
-            "maxTileRow": "29089",
-            "minTileCol": "0",
-            "maxTileCol": "32767"
-          },
-          "16": {
-            "minTileRow": "7357",
-            "maxTileRow": "58178",
-            "minTileCol": "0",
-            "maxTileCol": "65535"
-          },
-          "17": {
-            "minTileRow": "14714",
-            "maxTileRow": "116357",
-            "minTileCol": "0",
-            "maxTileCol": "131071"
-          },
-          "18": {
-            "minTileRow": "29428",
-            "maxTileRow": "232715",
-            "minTileCol": "0",
-            "maxTileCol": "262143"
-          },
-          "19": {
-            "minTileRow": "58856",
-            "maxTileRow": "465431",
-            "minTileCol": "0",
-            "maxTileCol": "524287"
-          }
-        }
-      },
-      "metadata": [
-        {
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO",
-          "format": ""
-        },
-        {
-          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO",
-          "format": ""
-        }
-      ],
-      "styles": [
-        {
-          "name": "normal",
-          "title": "Légende générique",
-          "current": true,
-          "url": null
-        }
-      ],
-      "legends": [
-        {
-          "format": "image/jpeg",
-          "url": "https://data.geopf.fr/annexes/ressources/legendes/LEGEND.jpg",
-          "minScaleDenominator": "200"
-        }
-      ],
-      "formats": [
-        {
-          "name": "image/jpeg",
           "current": true
         }
       ]
@@ -2565,11 +2139,11 @@
       },
       "metadata": [
         {
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO",
+          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO",
           "format": ""
         },
         {
-          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO",
+          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO",
           "format": ""
         }
       ],
@@ -2885,11 +2459,11 @@
       },
       "metadata": [
         {
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO",
+          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO",
           "format": ""
         },
         {
-          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO",
+          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO",
           "format": ""
         }
       ],
@@ -2940,12 +2514,12 @@
       "queryable": true,
       "metadata": [
         {
-          "format": "application/xml",
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO"
-        },
-        {
           "format": "text/html",
           "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO"
+        },
+        {
+          "format": "application/xml",
+          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO"
         }
       ],
       "styles": [
@@ -3930,12 +3504,12 @@
       "queryable": false,
       "metadata": [
         {
-          "format": "text/html",
-          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO"
-        },
-        {
           "format": "application/xml",
           "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO"
+        },
+        {
+          "format": "text/html",
+          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO"
         }
       ],
       "styles": [
@@ -3999,15 +3573,15 @@
       "metadata": [
         {
           "format": "application/xml",
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_PCRS"
-        },
-        {
-          "format": "application/xml",
           "url": "https://geoservices.ign.fr/sites/default/files/2021-07/PCRS_1-0.xml"
         },
         {
           "format": "text/html",
           "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_PCRS"
+        },
+        {
+          "format": "application/xml",
+          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_PCRS"
         }
       ],
       "styles": [
@@ -4070,12 +3644,12 @@
       "queryable": false,
       "metadata": [
         {
-          "format": "application/xml",
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO"
-        },
-        {
           "format": "text/html",
           "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO"
+        },
+        {
+          "format": "application/xml",
+          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO"
         }
       ],
       "styles": [
