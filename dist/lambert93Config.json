@@ -5,6 +5,7 @@
         "CADASTRALPARCELS.PARCELLAIRE_EXPRESS.L93$GEOPORTAIL:OGC:WMTS",
         "CADASTRALPARCELS.PARCELS.L93$GEOPORTAIL:OGC:WMTS",
         "GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2.L93$GEOPORTAIL:OGC:WMTS",
+        "HR.ORTHOIMAGERY.ORTHOPHOTOS.L93$GEOPORTAIL:OGC:WMTS",
         "SCANEM40_PYR_PNG_FXX_LAMB93$GEOPORTAIL:OGC:WMS",
         "GEOGRAPHICALGRIDSYSTEM.DFCI:carro_dfci_1x1_l93$GEOPORTAIL:OGC:WFS",
         "GEOGRAPHICALGRIDSYSTEM.DFCI:carro_dfci_2x2_l93$GEOPORTAIL:OGC:WFS"
@@ -95,11 +96,11 @@
       },
       "metadata": [
         {
-          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_PARCELLAIRE-EXPRESS-PCI",
+          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_PARCELLAIRE-EXPRESS-PCI",
           "format": ""
         },
         {
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_PARCELLAIRE-EXPRESS-PCI",
+          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_PARCELLAIRE-EXPRESS-PCI",
           "format": ""
         }
       ],
@@ -255,11 +256,11 @@
       },
       "metadata": [
         {
-          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-PARCELLAIRE",
+          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-PARCELLAIRE",
           "format": ""
         },
         {
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-PARCELLAIRE",
+          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-PARCELLAIRE",
           "format": ""
         }
       ],
@@ -467,6 +468,146 @@
         }
       ]
     },
+    "HR.ORTHOIMAGERY.ORTHOPHOTOS.L93$GEOPORTAIL:OGC:WMTS": {
+      "name": "HR.ORTHOIMAGERY.ORTHOPHOTOS.L93",
+      "title": "Photographies aériennes Lambert 93",
+      "description": "Photographies aériennes",
+      "globalConstraint": {
+        "maxScaleDenominator": 11702857.142857144,
+        "minScaleDenominator": 714.2857142857143,
+        "bbox": {
+          "left": -5.0,
+          "right": 10.0,
+          "top": 52.0,
+          "bottom": 40.0
+        }
+      },
+      "serviceParams": {
+        "id": "OGC:WMTS",
+        "version": "1.0.0",
+        "serverUrl": {
+          "lambert93": "https://data.geopf.fr/wmts"
+        }
+      },
+      "defaultProjection": "EPSG:2154",
+      "wmtsOptions": {
+        "tileMatrixSetLink": "2154_10cm_6_20",
+        "tileMatrixSetLimits": {
+          "6": {
+            "minTileRow": "5",
+            "maxTileRow": "7",
+            "minTileCol": "0",
+            "maxTileCol": "1"
+          },
+          "7": {
+            "minTileRow": "11",
+            "maxTileRow": "14",
+            "minTileCol": "0",
+            "maxTileCol": "3"
+          },
+          "8": {
+            "minTileRow": "22",
+            "maxTileRow": "29",
+            "minTileCol": "0",
+            "maxTileCol": "6"
+          },
+          "9": {
+            "minTileRow": "45",
+            "maxTileRow": "58",
+            "minTileCol": "0",
+            "maxTileCol": "12"
+          },
+          "10": {
+            "minTileRow": "90",
+            "maxTileRow": "116",
+            "minTileCol": "0",
+            "maxTileCol": "24"
+          },
+          "11": {
+            "minTileRow": "181",
+            "maxTileRow": "233",
+            "minTileCol": "0",
+            "maxTileCol": "49"
+          },
+          "12": {
+            "minTileRow": "363",
+            "maxTileRow": "467",
+            "minTileCol": "1",
+            "maxTileCol": "99"
+          },
+          "13": {
+            "minTileRow": "726",
+            "maxTileRow": "934",
+            "minTileCol": "2",
+            "maxTileCol": "197"
+          },
+          "14": {
+            "minTileRow": "1452",
+            "maxTileRow": "1868",
+            "minTileCol": "4",
+            "maxTileCol": "394"
+          },
+          "15": {
+            "minTileRow": "2905",
+            "maxTileRow": "3737",
+            "minTileCol": "8",
+            "maxTileCol": "788"
+          },
+          "16": {
+            "minTileRow": "5810",
+            "maxTileRow": "7474",
+            "minTileCol": "17",
+            "maxTileCol": "1575"
+          },
+          "17": {
+            "minTileRow": "11621",
+            "maxTileRow": "14948",
+            "minTileCol": "35",
+            "maxTileCol": "3150"
+          },
+          "18": {
+            "minTileRow": "23242",
+            "maxTileRow": "29897",
+            "minTileCol": "70",
+            "maxTileCol": "6300"
+          },
+          "19": {
+            "minTileRow": "46484",
+            "maxTileRow": "59794",
+            "minTileCol": "140",
+            "maxTileCol": "12600"
+          },
+          "20": {
+            "minTileRow": "92969",
+            "maxTileRow": "119589",
+            "minTileCol": "281",
+            "maxTileCol": "25200"
+          }
+        }
+      },
+      "metadata": [],
+      "styles": [
+        {
+          "name": "normal",
+          "title": "Légende générique",
+          "current": true,
+          "url": null
+        }
+      ],
+      "legends": [
+        {
+          "format": "image/jpeg",
+          "url": "https://data.geopf.fr/annexes/ressources/legendes/LEGEND.jpg",
+          "minScaleDenominator": "200"
+        }
+      ],
+      "formats": [
+        {
+          "name": "image/jpeg",
+          "current": true
+        }
+      ]
+    },
     "SCANEM40_PYR_PNG_FXX_LAMB93$GEOPORTAIL:OGC:WMS": {
       "name": "SCANEM40_PYR_PNG_FXX_LAMB93",
       "title": "SCANEM40 LAMB93 FXX 2012",
@@ -492,12 +633,12 @@
       "queryable": false,
       "metadata": [
         {
-          "format": "application/xml",
-          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_SCAN-EM-40K"
-        },
-        {
           "format": "text/html",
           "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-EM-40K"
+        },
+        {
+          "format": "application/xml",
+          "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_SCAN-EM-40K"
         }
       ],
       "styles": [
